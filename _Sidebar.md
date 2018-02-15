@@ -1,8 +1,8 @@
 # Manual contents
 * [Graphical interface](https://github.com/peterson-tim-j/HydroSight/wiki/Graphical-interface)
- * [Project description](https://github.com/peterson-tim-j/HydroSight/wiki/Project-description)
- * [Data preparation](https://github.com/peterson-tim-j/HydroSight/wiki/Date-preparation)
- * [Model construction](https://github.com/peterson-tim-j/HydroSight/wiki/Date-preparation)
+  * [Project description](https://github.com/peterson-tim-j/HydroSight/wiki/Project-description)
+  * [Data preparation](https://github.com/peterson-tim-j/HydroSight/wiki/Date-preparation)
+  * [Model construction](https://github.com/peterson-tim-j/HydroSight/wiki/Date-preparation)
 * [Programmatic interface](https://github.com/peterson-tim-j/HydroSight/wiki/Programmatic-interface)
 * [Modules](https://github.com/peterson-tim-j/HydroSight/wiki/HydroSight-Modules)
  * [Hydrograph error & outlier detection](https://github.com/peterson-tim-j/HydroSight/wiki/Hydrograph-error-and-outlier-detection)
