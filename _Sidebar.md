@@ -1,4 +1,4 @@
-# HydroSight manual contents
+# Manual contents
 * [Graphical interface](https://github.com/peterson-tim-j/HydroSight/wiki/Graphical-interface)
 * [Programmatic interface](https://github.com/peterson-tim-j/HydroSight/wiki/Programmatic-interface)
 * [Modules](https://github.com/peterson-tim-j/HydroSight/wiki/HydroSight-Modules)
