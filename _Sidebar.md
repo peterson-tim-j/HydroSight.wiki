@@ -7,7 +7,7 @@
 
 **[Programmatic interface](https://github.com/peterson-tim-j/HydroSight/wiki/Programmatic-interface)**
 
-[Modules](https://github.com/peterson-tim-j/HydroSight/wiki/HydroSight-Modules)
+* [Modules](https://github.com/peterson-tim-j/HydroSight/wiki/HydroSight-Modules)
   * [Hydrograph error & outlier detection](https://github.com/peterson-tim-j/HydroSight/wiki/Hydrograph-error-and-outlier-detection)
   * [Time-series models](https://github.com/peterson-tim-j/HydroSight/wiki/Time-series-models)
     * [Transfer function noise model](https://github.com/peterson-tim-j/HydroSight/wiki/Transfer-function-noise-(TFN)-model)
@@ -17,7 +17,7 @@
       * [Forcing transform functions](https://github.com/peterson-tim-j/HydroSight/wiki/Forcing-transformation-functions)
         * [Soil moisture](https://github.com/peterson-tim-j/HydroSight/wiki/Soil-moisture-model)
         * [Soil moisture (2 layer)](https://github.com/peterson-tim-j/HydroSight/wiki/Soil-moisture-model-(2-layers))
-      * [Exponential smoothing model](https://github.com/peterson-tim-j/HydroSight/wiki/Exponential-smoothing-model)
+   * [Exponential smoothing model](https://github.com/peterson-tim-j/HydroSight/wiki/Exponential-smoothing-model)
 
 **[Calibration](https://github.com/peterson-tim-j/HydroSight/wiki/Calibration)**
    * [SP-UCI](https://github.com/peterson-tim-j/HydroSight/wiki/SP-UCI)
