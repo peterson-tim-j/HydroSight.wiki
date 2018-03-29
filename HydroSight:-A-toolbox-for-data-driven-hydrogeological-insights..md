@@ -10,7 +10,9 @@ hydrograph time-series modeling framework (Peterson and Western, 2014) that faci
 
 HydroSight can be used in two ways:
 * **Programmatically**: using a  collection Matlab of object-oriented classes that provides enormous flexibility to built time-series models and develop new models and components.
-* **Graphical User Interface**: stand alone application that provides a highly flexible framework for the efficient construction, modelling and simulation of an unlimited number of models within a simple graphical environment. 
+* **Graphical User Interface**: stand alone application that provides a highly flexible framework for the efficient construction, modelling and simulation of an unlimited number of models within a simple graphical environment.
+
+|  
 
 This wiki focuses on the various modelling approaches and the GUI. It does not focus on the programmatic use, but which is documented within the header to most classes, methods and functions.
 
