@@ -1,5 +1,3 @@
-# HydroSight: _A toolbox for data-driven hydrogeological insights._
-
 ## Overview
 HydroSight is a highly flexible statistical toolbox and user interface for getting more quantitative value from groundwater level monitoring data.  Currently, the toolbox contains a highly flexible groundwater
 hydrograph time-series modeling framework (Peterson and Western, 2014) that facilitates the following:
