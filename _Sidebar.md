@@ -29,3 +29,4 @@
   * [About the developers](https://github.com/peterson-tim-j/HydroSight/wiki/About-the-developers)
   * [Collaborations]()
   * [Talk to us]()
+  * [Acknowledgements](https://github.com/peterson-tim-j/HydroSight/wiki/Acknowledgements)
