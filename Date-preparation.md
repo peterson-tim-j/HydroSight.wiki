@@ -30,8 +30,8 @@ To analyse a series of bores, complete the following steps:
 
 ## Inputs
 The following inputs are available for this tab. The *bold* inputs are required. 
-* _*Obs. Head File*_: a .csv file of the observed head with columns _bore ID_, _year_, _month_, _day_, _head_.
-* _*Bore ID*_: a string for the bore ID to analyse. A pane on the right should be displayed when you place the cursor in this cell that lists the bore IDs within the above file.
+* _**Obs. Head File**_: a .csv file of the observed head with columns _bore ID_, _year_, _month_, _day_, _head_.
+* _**Bore ID**_: a string for the bore ID to analyse. A pane on the right should be displayed when you place the cursor in this cell that lists the bore IDs within the above file.
 * _Bore Depth (Below Surface)_: used for checking if the water level is implausibly deep. Units are assumed to be the same as the the water level observations. 
 * _Surface Elevation_: used for checking if the water level is implausibly high (i.e. > land elevation + casing length).
 * _Casing Length (above surface)_: as for surface elevation input. Units are assumed to be the same as the the water level observations. 
