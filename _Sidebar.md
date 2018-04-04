@@ -7,6 +7,8 @@
 
 **[Programmatic interface](https://github.com/peterson-tim-j/HydroSight/wiki/Programmatic-interface)**
 
+**[Data requirements](https://github.com/peterson-tim-j/HydroSight/wiki/Data-Requirements)**
+
 **[Hydrograph error & outlier detection](https://github.com/peterson-tim-j/HydroSight/wiki/Hydrograph-error-and-outlier-detection)**
 
 **[Time-series models](https://github.com/peterson-tim-j/HydroSight/wiki/Time-series-models)**
