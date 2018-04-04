@@ -27,7 +27,7 @@
       * [Soil moisture (2 layer)](https://github.com/peterson-tim-j/HydroSight/wiki/Soil-moisture-model-(2-layers))
   * [Exponential smoothing model](https://github.com/peterson-tim-j/HydroSight/wiki/Exponential-smoothing-model)
 
-**[What is Calibration](https://github.com/peterson-tim-j/HydroSight/wiki/What-is-Calibration%3F)**
+**[What is Calibration?](https://github.com/peterson-tim-j/HydroSight/wiki/What-is-Calibration%3F)**
 
 **[Support]()**
   * [Examples]()
