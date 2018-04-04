@@ -26,5 +26,6 @@
 **[Support]()**
   * [Examples]()
   * [FAQ]()
+  * [About the developers](https://github.com/peterson-tim-j/HydroSight/wiki/About-the-developers)
   * [Collaborations]()
   * [Talk to us]()
