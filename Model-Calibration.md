@@ -32,6 +32,8 @@ The time-series models can be challenging to calibrate and it often requires 100
  5. Click on the button _Calibrate Selected Models_ to calibrate the models. The progress is displayed in the column _Calib. Status_.
  6. Review the calibration results using the performance statistics within the table and the detailed results within the right-hand pane.
 
+** TO DO: ** detail the calibration GUI and the steps for its use.
+
 ## Inputs
 
  The following inputs are available for this tab. The *bold* inputs are required:
@@ -54,9 +56,10 @@ The time-series models can be challenging to calibrate and it often requires 100
  details. Note, the AIC is calculated using the least squares estimate of the liklihood function.
  * _Eval. Period AIC_ : The Akaike information criterion during the evaluation period.
 
- In addition to the above table of outputs, detailed outputs can be shown in the right-hand pane. The available outputs are detailed below. To access these outputs, select the required output from the right-hand drop-down menu and then place the cursor 
- in a cell for the required model.
+ In addition to the above table of outputs, detailed outputs can be shown in the right-hand pane. The available outputs are detailed below. To access these outputs, select the required output from the right-hand drop-down menu and then place the cursor in a cell for the required model.
  
+** TO DO: ** detail the new calibration analysis windows and add a screenshot of a GUI. When doing this place the list below as a sub-item.
+
  * _Data & residuals_ : table of estimated water level and noise. The table
  can be selected and copied and pasted into, say, Excel.
  * _Parameter values_ : the optimal calibrated parameter values.
