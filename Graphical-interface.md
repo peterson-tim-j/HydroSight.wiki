@@ -20,11 +20,12 @@ To assist in managing your project, the GUI contains a number of project wide to
 * **Move models from HDD to RAM**: Move all project time-series models stored on the HDD back to RAM. If the project has a large number of models, then the project may require all available RAM.
 * **Exit**: Close _HydroSight_.
 
-**_Examples_ menu options:**
-* TFN model - Landuse change
-* TFN model - Pumping and climate
+**_Examples_ menu options:** 
+* **TFN model - Landuse change**: Load a project demonstrating the modelling of climate forcing and climate plus land cover change forcing using transfer function noise time-series models. 
+* **TFN model - Pumping and climate**: Load a project demonstrating the modelling of pumping and climate forcing using transfer function noise time-series models.
+* **Online examples**: Open the HydroSight_ wiki page of additional example models. 
 
-HELP menu:
+**_Help_ menu:**
 * Overview
 * User Interface
 * Programmatic Use
