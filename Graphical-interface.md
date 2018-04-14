@@ -1,13 +1,15 @@
 ## Overview
-The graphical user interface (GUI) for HydroSight provides an efficient means to build a wide range of groundwater time-series models without knowledge of Matlab programming or a copy of Matlab. It comprises of two independent componants:
+The graphical user interface (GUI) for HydroSight provides an efficient means to build a wide range of groundwater time-series models without knowledge of Matlab programming or a copy of Matlab. It comprises of two independent components:
 * Data Preparation: a data analysis and outlier detection module for detecting and removing erroneous water level observations prior to time-series modelling.
 * Time-series Modelling: a time-series modelling module for simulating hydrographs and, for example, decomposition of the hydrographs to drivers.
 
+A _HydroSight_ project can contain both types of components and the number models within a project is limited only by the computer RAM and hard-disk capacity. 
+
 ## Project Tools
 
-The menu options provide tools for managing _HydroSight_ project files. Below are of the menu items is detailed:
+To assist in managing your project, the GUI contains a number of project wide tools. The tools are listed in the menu and each items is detailed below:
 
-* New Project
+* **New Project**
 * Set Project Folder ...
 * Open Project...
 * Import Model(s) ...'
