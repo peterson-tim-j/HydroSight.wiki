@@ -3,7 +3,7 @@ The graphical user interface (GUI) for HydroSight provides an efficient means to
 * Data Preparation: a data analysis and outlier detection module for detecting and removing erroneous water level observations prior to time-series modelling.
 * Time-series Modelling: a time-series modelling module for simulating hydrographs and, for example, decomposition of the hydrographs to drivers.
 
-A _HydroSight_ project can contain both types of components and the number models within a project is limited only by the computer RAM and hard-disk capacity. 
+A _HydroSight_ project can contain both types of components and the number models within a project is limited only by the computer RAM and hard-disk capacity. However, only one _HydroSight_ project can be loaded. 
 
 ## Project Tools
 
@@ -13,7 +13,7 @@ To assist in managing your project, the GUI contains a number of project wide to
 * **Set Project Folder ...**: Define the folder for the _HydroSight_ project. This must be done bore a time-series model is built and all input data file must be listed within this folder, or a sub-folder.
 * **Open Project...**: Close the current project and open an existing _HydroSight_ project file.
 * **Import Model(s) ...**: Import user selected time-series models from another _HydroSight_ project file into the current project. Currently, this feature does not allow importing of _Data Preparation_ models. When a time-series model is imported, if a duplicate model exists within the current project then the model label is renamed with an extension denoting that it has been imported.  
-* **Save Project as ...**
+* **Save Project as ...**: Save the current project to a new file name.
 * **Save Project**
 * **Move models from RAM to HDD...**
 * **Exit**
