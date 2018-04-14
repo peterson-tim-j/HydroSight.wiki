@@ -26,17 +26,14 @@ To assist in managing your project, the GUI contains a number of project wide to
 * **Online examples**: Open the HydroSight_ wiki page of additional example models. 
 
 **_Help_ menu:**
-* Overview
-* User Interface
-* Programmatic Use
-* Calibration Fundementals
-* Algorithm Documentation
-* Publications
-* Check for updates at GitHub
-* Submit bug report to GitHub
-* License and Disclaimer
-* Version
-* About
+* **Online Help**: Open the online wiki help.
+* **Algorithm Documentation**: Open the algorithm documentation within the source code.
+* **Publications**: Access _HydroSight_ related publications.
+* **Check for updates at GitHub**: Check for new _HydroSight_ releases.
+* **Submit bug report to GitHub**: Submit a bug or feature request to the project site.
+* **License and Disclaimer**: View the software end user license and disclaimer.
+* **Version**: View the version of the release being used.
+* **About**: View the _HydroSight_ splash screen.
 
 ## In-built Help
 The GUI also has built in help. Aspects of this help are summarised below and shown within the following figure. 
