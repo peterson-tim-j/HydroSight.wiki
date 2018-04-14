@@ -33,6 +33,10 @@ HELP menu:
 * Version
 * About
 
+## In-built Help
+The GUI also has built in help. Aspects of this help are summarised below and shown within the following figure. 
+* tool-tips are provided within most sections of the GUI. 
+* selected time-series models and functions show a summary pane describing the function (eg bottom-right of screenshot).
 
 ## _HydroSight_ Modules  
 The GUI consists of the following modules, each shown as a tab within the main interface. Depending upon what you want to do, only some of the modules may be required: 
@@ -42,9 +46,3 @@ The GUI consists of the following modules, each shown as a tab within the main i
 * [Time-series Model Construction](https://github.com/peterson-tim-j/HydroSight/wiki/Model-construction): the time-series module for inputting data and defining the model structure.
 * [Time-series Model Calibration](https://github.com/peterson-tim-j/HydroSight/wiki/Model-Calibration): the time-series module for calibrating the constructed models.
 * [Time-series Model Simulation](https://github.com/peterson-tim-j/HydroSight/wiki/Model-simulation): the time-series module to use a calibrated model for scenario investigations or hydrograph interpolation or extrapolation.
-
-## In-built Help
-The GUI also has built in help. Aspects of this help are summarised below and shown within the following figure. 
-* tool-tips are provided within most sections of the GUI. 
-* transfer function noise models (TFN) sub-functions show a summary pane describing the function (see bottom-right of screenshot).
-* example TFN models can be loaded from the GUI menu.
