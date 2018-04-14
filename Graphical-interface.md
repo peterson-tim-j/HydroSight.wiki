@@ -1,6 +1,6 @@
 ## Overview
 The graphical user interface (GUI) for HydroSight provides an efficient means to build a wide range of groundwater time-series models without knowledge of Matlab programming or a copy of Matlab. It comprises of two independent components:
-* Data Preparation: a data analysis and outlier detection module for detecting and removing erroneous water level observations prior to time-series modelling.
+* [Data Preparation](https://github.com/peterson-tim-j/HydroSight/wiki/Hydrograph-error-and-outlier-detection): a data analysis and outlier detection module for detecting and removing erroneous water level observations prior to time-series modelling.
 * [Time-series Modelling](https://github.com/peterson-tim-j/HydroSight/wiki/Time-series-models): a time-series modelling module for simulating hydrographs and, for example, decomposition of the hydrographs to drivers.
 
 A _HydroSight_ project can contain both types of components and the number models within a project is limited only by the computer RAM and hard-disk capacity. However, only one _HydroSight_ project can be loaded at a time. 
