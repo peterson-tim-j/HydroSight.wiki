@@ -8,17 +8,19 @@ A _HydroSight_ project can contain both types of components and the number model
 ## Project Tools
 
 To assist in managing your project, the GUI contains a number of project wide tools. The tools are listed in the menu and each items is detailed below:
-### _File_
-* **New Project**: Close the current project and create a new _HydroSight_ project.
-* **Set Project Folder ...**: Define the folder for the _HydroSight_ project. This must be done bore a time-series model is built and all input data file must be listed within this folder, or a sub-folder.
-* **Open Project...**: Close the current project and open an existing _HydroSight_ project file.
-* **Import Model(s) ...**: Import user selected time-series models from another _HydroSight_ project file into the current project. Currently, this feature does not allow importing of _Data Preparation_ models. When a time-series model is imported, if a duplicate model exists within the current project then the model label is renamed with an extension denoting that it has been imported.  
-* **Save Project as ...**: Save the current project to a new file name.
-* **Save Project**
-* **Move models from RAM to HDD...**
-* **Exit**
 
-Examples menu:
+**_File_ menu options:**
+* **New Project**: Close the current project and create a new _HydroSight_ project.
+* **Set Project Folder**: Define the folder for the _HydroSight_ project. This must be done bore a time-series model is built and all input data file must be listed within this folder, or a sub-folder.
+* **Open Project**: Close the current project and open an existing _HydroSight_ project file.
+* **Import Model(s)**: Import user selected time-series models from another _HydroSight_ project file into the current project. Currently, this feature does not allow importing of _Data Preparation_ models. When a time-series model is imported, if a duplicate model exists within the current project then the model label is renamed with an extension denoting that it has been imported.  
+* **Save Project as**: Save the current project to a new file name.
+* **Save Project**: Save the current project to the prior defined file name.
+* **Move models from RAM to HDD**: Move all project time-series models off RAM storage to the HDD. All built, calibrated and simulated time-series models are moved to the hard disk. This allows significantly more models to be analysed within one project. However, any operation requiring access to the models may be very slow. Such operations include changing settings or plot and exporting results. Hence, it is highly advisable to store the project file on a local hard-drive, and not a network location. Importantly, changes made to a model (e.g. rebuilting, calibrating or simulating) will be automatically saved to the project file. The project data tables within each tab will however not be automatically saved.
+* **Move models from HDD to RAM**: Move all project time-series models stored on the HDD back to RAM. If the project has a large number of models, then the project may require all available RAM.
+* **Exit**: Close _HydroSight_.
+
+**_Examples_ menu options:**
 * TFN model - Landuse change
 * TFN model - Pumping and climate
 
