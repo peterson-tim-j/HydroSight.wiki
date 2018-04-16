@@ -1,15 +1,17 @@
 ## Overview
-The _Model Calibration_ tab allows the global calibration of constructed time-series models. The global optima can be identified as a single best parameter set or a population of parameter sets, which allows quantification of the parameter and simulation nonlinear uncertainty. For the former, use the calibration methods _CMA-ES_ or _SP-UCI_ (a variant on Shuffled Complex Evolution). For uncertainty estimation, use the metthod _DREAM_. Finally, if you are unfamiliar with global calibration, see [What is calibration?](https://github.com/peterson-tim-j/HydroSight/wiki/What-is-Calibration%3F). 
+Each constructed time series model contains multiple parameters that must be estimated. Within _HydroSight_ this is achieved using numerical calibration whereby the parameters are automatically adjusted to produce a good fit to the observed hydrograph.  Once a model is calibrated the following tasks can be undertaken:
 
-The time-series models can be challenging to calibrate and it often requires 100,000+ model runs. To reduce the calibration time, use a PC with many cores and for the TFN models consider limiting the years of input forcing data prior to the first water level observation to ~20 years. 
+ * quantify the predictive reliability of the model;
+ * statistically identify the most plausible mechanisms at a bore by calibrating different models for a single bore;
+ * quantify various fluxes from the model, for example soil free drainage or _actual_ evapotranspiration;
 
- The calibration time can also be reduced by offloading the calibration to a high performance cluster. This allows numerous models to be calibrated simultaneously. Curently, this is a _beta_ feature and is limited to Linux clusters using PBS queue system and _mpiexec.hydra_ and with matlab  >=2014b installed. To offload the calibration, click on the button _HPC Offload_ (only available when runnign from within Matlab). Once the calibration is complete, click on _HPC Retrieval_ to inport the results back into your project. Additionally, the model TFN time-series model can also be calibrated using Xeon Phi co-processor cards. If a co-processor card is available on the cluster then the numerical intergration step of the TFN model will be undertaken using the co-processor card(s). To use this features, the cluster will also require the Intel compiler ICC >=2013.
-
- Once a model is calibrated the following tasks can be undertaken within the [model simulation](https://github.com/peterson-tim-j/HydroSight/wiki/Model-simulation) tab: 
+Additionally, the following tasks can also be underaken within the [model simulation](https://github.com/peterson-tim-j/HydroSight/wiki/Model-simulation) tab once a model is calibrated: 
 
  * simulation of the groundwater head.
  * split-sample evaluation of the calibration using observation data not included in the calibration.
  * calculation of various performance statistics and a variogram of the residuals.
+
+Multiple calibration methods are available within the _Model Calibration_ tab. One class of methods tried to identify a single parameter that produces the very best possible fit to the hydrograph (i.e. the global optima) and a second class  tries to identity a population of parameter sets (typically, 1000's) that all produce an _acceptable_ fit to the hydrograph, and which allows quantification of the parameter and simulation nonlinear uncertainty. For the former, use the calibration methods _CMA-ES_ or _SP-UCI_ (a variant on Shuffled Complex Evolution). For uncertainty estimation, use the metthod _DREAM_. Finally, if you are unfamiliar with global calibration, see [What is calibration?](https://github.com/peterson-tim-j/HydroSight/wiki/What-is-Calibration%3F). 
 
  The screenshot below illustrates the main features of the tab. Specifically:
 
@@ -32,7 +34,10 @@ The time-series models can be challenging to calibrate and it often requires 100
  5. Click on the button _Calibrate Selected Models_ to calibrate the models. The progress is displayed in the column _Calib. Status_.
  6. Review the calibration results using the performance statistics within the table and the detailed results within the right-hand pane.
 
-** TO DO: ** detail the calibration GUI and the steps for its use.
+## Tips and Tricks
+Time-series models can be challenging to calibrate and often require 100,000+ model runs. To reduce the calibration time, use a PC with many cores and for the TFN models consider limiting the years of input forcing data prior to the first water level observation to ~20 years. 
+
+The calibration time can also be reduced by offloading the calibration to a high performance cluster. This allows numerous models to be calibrated simultaneously. Curently, this is a _beta_ feature and is limited to Linux clusters using PBS queue system and _mpiexec.hydra_ and with matlab  >=2014b installed. To offload the calibration, click on the button _HPC Offload_ (only available when runnign from within Matlab). Once the calibration is complete, click on _HPC Retrieval_ to inport the results back into your project. Additionally, the model TFN time-series model can also be calibrated using Xeon Phi co-processor cards. If a co-processor card is available on the cluster then the numerical intergration step of the TFN model will be undertaken using the co-processor card(s). To use this features, the cluster will also require the Intel compiler ICC >=2013.
 
 ## Inputs
 
