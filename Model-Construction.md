@@ -30,7 +30,7 @@
  To construct a time-series model for a bore, complete the following steps:
 
  1. Input a label for the model. This is used in the next tabs to define the model and must be unique.
- 2. Input the observed head, forcing data and coordinates files.
+ 2. Input the observed head, forcing data and coordinates files. See [Data Requirements](https://github.com/peterson-tim-j/HydroSight/wiki/Data-Requirements) for details of the input data structure.
  3. Input the bore ID to model. When you place the cursor in the _Bore ID_ column a list of bore IDs should be displayed on the right, from which you can select a bore ID.
  4. Select the type of model. The available models are [Transfer Function Noise (TFN) models](https://github.com/peterson-tim-j/HydroSight/wiki/Forcing-transformation-functions) and [Exponential Smoothing models](https://github.com/peterson-tim-j/HydroSight/wiki/Exponential-smoothing-model). The TFN model is the recommended model for forcing decomposition and interpolation or extrapolation.
  5. Define the model options. Selected models (e.g. TFN models) will display a pane on the right for you to define the model. See [Transfer Function Noise (TFN) models](https://github.com/peterson-tim-j/HydroSight/wiki/Forcing-transformation-functions) for details on building a TFN model. 
