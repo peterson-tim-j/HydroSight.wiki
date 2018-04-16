@@ -39,6 +39,22 @@
  8. If any models were successfully constructed then you can proceed to the
  calibration tab, where these models will be listed.
 
+## Tips and Tricks
+
+A number of features are exist to allow the efficient construction of many models. Below are some suggested approaches:
+
+* Create a model for many bores, with each bore having the same model by:
+   1. create a singe head data .csv file that contains all the bore IDs to analyse;
+   2. within the _HydroSight_ model construction tab, input the settings and model options for one model;
+   3. build the one model;
+   4. select the one model and click on the button "_Export Table data_" to create a .csv of the table data;
+   5. open the .csv file within a spreadsheet;
+   6. duplicate the single row of data down to the required number of models;
+   7. within each row, change the bore ID value to bore to analyse and then save and close the .csv file;   
+   8. within the _HydroSight_ model construction tab, click on the button "_Append Table Data_" to import the .csv from the prior step.
+   9. the _HydroSight_ model construction tab should now list all of the models showing within the .csv file;
+   10. right-click within the construction table to select all models and then click on the buton _Build Selected Models_". 
+
 ## Inputs
 
  The following inputs are available for this tab. The *bold* inputs are required. 
