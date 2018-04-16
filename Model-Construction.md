@@ -32,8 +32,8 @@
  1. Input a label for the model. This is used in the next tabs to define the model and must be unique.
  2. Input the observed head, forcing data and coordinates files.
  3. Input the bore ID to model. When you place the cursor in the _Bore ID_ column a list of bore IDs should be displayed on the right, from which you can select a bore ID.
- 4. Select the type of model. The available models are <doc_TFN.html Transfer Function Noise (TFN) models> and <doc_ExpSmooth.html Exponential Smoothing models>. The TFN model is the recommended model for forcing decomposition and interpolation or extrapolation.
- 5. Define the model options. Selected models (e.g. TFN models) will display a pane on the right for you to define the model. See <doc_TFN.html here> for details on building a TFN model.
+ 4. Select the type of model. The available models are [Transfer Function Noise (TFN) models](https://github.com/peterson-tim-j/HydroSight/wiki/Forcing-transformation-functions) and [Exponential Smoothing models](https://github.com/peterson-tim-j/HydroSight/wiki/Exponential-smoothing-model). The TFN model is the recommended model for forcing decomposition and interpolation or extrapolation.
+ 5. Define the model options. Selected models (e.g. TFN models) will display a pane on the right for you to define the model. See [Transfer Function Noise (TFN) models](https://github.com/peterson-tim-j/HydroSight/wiki/Forcing-transformation-functions) for details on building a TFN model.
  6. Select the models to be constructed using the left column of tick boxes.
  7. Click on the button _Build Selected Models_ to build the models.
  8. If any models were successfully constructed then you can proceed to the
