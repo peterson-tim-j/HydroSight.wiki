@@ -26,17 +26,23 @@ The [TFN](https://github.com/peterson-tim-j/HydroSight/wiki/Transfer-function-no
    * The forcing data file right three columns are _Rain_mm_, _FAO56_PET_mm_ and _Landuse_change_frac_. Theses columns can have any name and are the forcing data available for input to the time-series model.
    * The forcing data file has the following requirements: a daily time step, no time-step gaps and the first data point many years before the first water level observation, which in this tutorial is 1983.
    * The coordinates data file (coordinates.csv) must have the following three columns: _SiteID_, _Easting_ and _Northing_. The rows must list the location of all observation bores within the head .csv file and all columns within the forcing data .csv file and the _SiteID_ inputs must be identical to that within the respective files.
-  * The coordinates file easting and northing is, currently, only used when modelling pumping drawdown. For climate only models the coordinates can be any number.
+   * The coordinates file easting and northing is, currently, only used when modelling pumping drawdown. For climate only models the coordinates can be any number.
  
-
-
-
-
-
-
-
-
 ## Building the Model
+
+To build a time-series model of a groundwater hydrograph complete the tasks below:
+
+1. Open _HydroSight_.
+2. Click on the tab _Model Construction_.
+3. Set the project folder to where the input data was saved using the menu _File_ > _Set Project Folder_.
+4. In the column _Model Label_, enter a title for the model. This can be anything but must start with a letter and be unique to the other model lebsl within the project. In this example let's input _"controlCatchment_model1"_.
+5. Input the head file by placing the cursor in the next cell to the right (column _Obs. Head File_). This should open a file selection window showing the files within the project folder. Use it to select the file _"obsHead.csv"_.
+6. Input the forcing file by placing the cursor in the column _Forcing Data File_. This should also open a file selection window showing the files within the project folder. Use it to select the file _"forcing.csv"_.
+7. Input the coordinates file by placing the cursor in column _Forcing Data File_. This should also open a file selection window showing the files within the project folder. Use it to select the file _"coordinates.csv"_.
+8. Select the bore to model by placing the cursor within the column _Bore ID_. This should cause a white box to be displayed on the right that lists all bore IDs within _"obsHead.csv"_. Click on "Bore_6416" to select it for this model.
+9. Select the type of time-series model using the drop-down in the column _Model Type_. Notes, when you select a model type, a text box should be shown on the right giving a summary of the selected model type. For this tutorial select _"Model_TFN"_.
+
+
 
 ## Calibrating the Model
 
