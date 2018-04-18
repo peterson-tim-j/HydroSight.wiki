@@ -12,12 +12,12 @@ In the following each of these steps is detailed.
 
 ## The input Data
 
-The [TFN](https://github.com/peterson-tim-j/HydroSight/wiki/Transfer-function-noise-(TFN)-model) models require the following three input (.csv)[https://en.wikipedia.org/wiki/Comma-separated_values] files. See [Data Requirements](https://github.com/peterson-tim-j/HydroSight/wiki/Data-Requirements) for general format requirements. The tasks for this step are:
+The [TFN](https://github.com/peterson-tim-j/HydroSight/wiki/Transfer-function-noise-(TFN)-model) models require the following three input [.csv](https://en.wikipedia.org/wiki/Comma-separated_values) files. See [Data Requirements](https://github.com/peterson-tim-j/HydroSight/wiki/Data-Requirements) for general format requirements. The tasks for this step are:
 
 1. Download the zipped example data from [here](https://github.com/peterson-tim-j/HydroSight/files/1923129/climate_only_tutorial.zip).
 2. Create a project folder on your computer.
 3. Unzip the example data into your project folder.
-4. Open each of the three (.csv)[https://en.wikipedia.org/wiki/Comma-separated_values] files within a spreadsheet and observe the following aspects of the _HydroSight_ data requirements:
+4. Open each of the three [.csv](https://en.wikipedia.org/wiki/Comma-separated_values) files within a spreadsheet and observe the following aspects of the _HydroSight_ data requirements:
    * The head file (obsHead.csv) data column _BoreID_ allows multiple bores to be within a single file. This file has two bores listed.
    * The head data can be of an irregular monitoring frequency.
    * The water level observations must be an elevation, not depth.
