@@ -1,5 +1,5 @@
 ## Overview
-This tutorial presents the steps for build a time-series model of a groundwater hydrograph using a [transfer function noise model (TFN)](time-series models) where the groundwater level elevation is only influenced by rainfall and evaporation. The major steps are:
+This tutorial presents the steps for build a time-series model of a groundwater hydrograph using a [transfer function noise model](time-series models)(TFN) where the groundwater level elevation is only influenced by rainfall and evaporation. The major steps are:
 1. preparing the input data;
 2. building the TFN model;
 3. calibrating the built model;
