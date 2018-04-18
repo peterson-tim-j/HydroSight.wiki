@@ -46,8 +46,9 @@ Now that the inputs and type of model are defined, the form of the [TFN](https:/
 
 ![TFN modle options](https://user-images.githubusercontent.com/8623994/38926506-477cbe0a-4346-11e8-9c1b-2d57f81be292.png)
 
-1. Within the top-left box, use the drop-down to select the type of transform to use. In this tutorial use _"climateTransform_soilMoistureModels"_ (see [here](https://github.com/peterson-tim-j/HydroSight/wiki/Soil-moisture-model) for model details). This will add a single storage soil moisture model to the time-series model.
+1. Within the top-left box (see red "1" above), use the drop-down to select the type of transform to use. In this tutorial use _"climateTransform_soilMoistureModels"_ (see [here](https://github.com/peterson-tim-j/HydroSight/wiki/Soil-moisture-model) for model details). This will add a single storage soil moisture model to the time-series model.
 2. Place the cursor within the column _"Input Data"_. This will display a grid below it. The left column of the grid lists the possible inputs for the model, which are precipitation, potential evapotranspiration and the fraction of the landscape influenced by the land cover being investigated. In this tutorial only precipitation, potential evapotranspiration are required. Hence, use the drop-down option in the right column to input _Rain_mm_ to the first row and _FAO56_PET_mm_ into the second row. For the input _TreeFraction_ input _"(none)"_ to turn this feature off within the model.
+3. Place the cursor within the column _Options_ to display options for setting the soil model parameters (see red "2" above).
 
 
 ## Calibrating the Model
