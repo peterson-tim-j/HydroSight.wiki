@@ -30,7 +30,7 @@ The [TFN](https://github.com/peterson-tim-j/HydroSight/wiki/Transfer-function-no
  
 ## Building the Model
 
-To build a time-series model of a groundwater hydrograph complete the tasks below:
+To start building a time-series model of a groundwater hydrograph complete the tasks below:
 
 1. Open _HydroSight_.
 2. Click on the tab _Model Construction_.
@@ -41,9 +41,11 @@ To build a time-series model of a groundwater hydrograph complete the tasks belo
 7. Input the coordinates file by placing the cursor in column _Forcing Data File_. This should also open a file selection window showing the files within the project folder. Use it to select the file _"coordinates.csv"_.
 8. Select the bore to model by placing the cursor within the column _Bore ID_. This should cause a white box to be displayed on the right that lists all bore IDs within _"obsHead.csv"_. Click on "Bore_6416" to select it for this model.
 9. Select the type of time-series model using the drop-down in the column _Model Type_. Notes, when you select a model type, a text box should be shown on the right giving a summary of the selected model type. For this tutorial select the option _"Model_TFN"_.
-10. To begin defining the form of the [TFN](https://github.com/peterson-tim-j/HydroSight/wiki/Transfer-function-noise-(TFN)-model) model, place the cursor within the column _Model Options_. This will display input box(es) on the right that are specific to the type of model. For TFN models the primary inputs are to [transform the input forcing data](https://github.com/peterson-tim-j/HydroSight/wiki/Forcing-transformation-functions) (e.g. transform precipitation into free-drainage), [weight input or transformed forcing data](https://github.com/peterson-tim-j/HydroSight/wiki/Weighting-functions) to fit the observed hydrograph. Below are the sub-tasks for defining the model options:
-  1. Within the top-left box, use the drop-down to select the type of transform to use. In this tutorial use _"climateTransform_soilMoistureModels"_ (see [here](https://github.com/peterson-tim-j/HydroSight/wiki/Soil-moisture-model) for model details). This will add a single storage soil moisture model to the time-series model.
-  2. Place the cursor within the column _"Input Data"_. This will display a grid below it. The left column of the grid lists the possible inputs for the model, which are precipitation, potential evapotranspiration and the fraction of the landscape influenced by the land cover being investigated. In this tutorial only precipitation, potential evapotranspiration are required. Hence, use the drop-down option in the right column to input _Rain_mm_ to the first row and _FAO56_PET_mm_ into the second row. For the input _TreeFraction_ input _"(none)"_ to turn this feature off within the model.
+
+Now that the inputs and type of model are defined, the form of the [TFN](https://github.com/peterson-tim-j/HydroSight/wiki/Transfer-function-noise-(TFN)-model) model can be defined by placing the cursor within the column _Model Options_. This will display input box(es) on the right that are specific to the type of model. For TFN models the primary inputs are to [transform the input forcing data](https://github.com/peterson-tim-j/HydroSight/wiki/Forcing-transformation-functions) (e.g. transform precipitation into free-drainage), [weight input or transformed forcing data](https://github.com/peterson-tim-j/HydroSight/wiki/Weighting-functions) to fit the observed hydrograph. Below are the tasks for defining the model options:
+
+1. Within the top-left box, use the drop-down to select the type of transform to use. In this tutorial use _"climateTransform_soilMoistureModels"_ (see [here](https://github.com/peterson-tim-j/HydroSight/wiki/Soil-moisture-model) for model details). This will add a single storage soil moisture model to the time-series model.
+2. Place the cursor within the column _"Input Data"_. This will display a grid below it. The left column of the grid lists the possible inputs for the model, which are precipitation, potential evapotranspiration and the fraction of the landscape influenced by the land cover being investigated. In this tutorial only precipitation, potential evapotranspiration are required. Hence, use the drop-down option in the right column to input _Rain_mm_ to the first row and _FAO56_PET_mm_ into the second row. For the input _TreeFraction_ input _"(none)"_ to turn this feature off within the model.
 
 
 ## Calibrating the Model
