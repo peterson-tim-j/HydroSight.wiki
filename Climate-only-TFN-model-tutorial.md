@@ -49,7 +49,12 @@ Now that the inputs and type of model are defined, the form of the [TFN](https:/
 1. Within the top-left box (see red "1" above), use the drop-down to select the type of transform to use. In this tutorial use _"climateTransform_soilMoistureModels"_ (see [here](https://github.com/peterson-tim-j/HydroSight/wiki/Soil-moisture-model) for model details). This will add a single storage soil moisture model to the time-series model.
 2. Place the cursor within the column _"Input Data"_. This will display a grid below it. The left column of the grid lists the possible inputs for the model, which are precipitation, potential evapotranspiration and the fraction of the landscape influenced by the land cover being investigated. In this tutorial only precipitation, potential evapotranspiration are required. Hence, use the drop-down option in the right column to input _Rain_mm_ to the first row and _FAO56_PET_mm_ into the second row. For the input _TreeFraction_ input _"(none)"_ to turn this feature off within the model.
 3. Place the cursor within the column _Options_ to display a table of options for setting the soil model parameters (see red "2" above). The column _Parameter_ lists the parameters, of which there are upto eleven and the column _Fixed or Calibrated?_ is used to specify which of the eleven are to be calibrated. In this example, set only the following parameters to _"Calib"_: _SMSC_, _k_sat_ and _beta_. The other parameters will be fixed at the _Initial Value_.
-
+4. Within the top-right box (see red "3" above) column _Component Name_, input a label for driver of heads to be simulated within the use the drop-down to select the type of transform to use (e.g. _"Recharge"_). 
+5. Use the drop-down within the column _Weighting Function_ to select _"responseFunction_Pearsons"_. When yo do this, a text bow should be shown below giving a summary of the function.
+6. Place the cursor within the column _Input Data_ to select which forcing time-series to weight using the Pearsons response function. When you do this, a white box should appear at the bottom that lists all input data from the forcing file plus all of the possible fluxes and state variables from the _"climateTransform_soilMoistureModels"_ function. Select the item _"climateTransform_soilMoistureModels : drainage normalised"_ to use the normalised free drainage daily time series.
+7. Click on the button "<" (see red "4" above) to push the set of model option back to the left hand table.
+8. Within the left hand table of models, use the checkbox to select the model you've been defining. 
+9. Click on the button _Build Selected Models_ to build the model. If successful, the then model status show show "Model built." 
 
 ## Calibrating the Model
 
