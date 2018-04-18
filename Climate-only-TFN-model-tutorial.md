@@ -18,14 +18,21 @@ The [TFN](https://github.com/peterson-tim-j/HydroSight/wiki/Transfer-function-no
 2. Create a project folder on your computer.
 3. Unzip the example data into your project folder.
 4. Open each of the three (.csv)[https://en.wikipedia.org/wiki/Comma-separated_values] files within a spreadsheet and observe the following aspects of the _HydroSight_ data requirements:
-   * The head file data column _BoreID_ allows multiple bores to be within a single file. This file has two bores listed.
+   * The head file (obsHead.csv) data column _BoreID_ allows multiple bores to be within a single file. This file has two bores listed.
    * The head data can be of an irregular monitoring frequency.
    * The water level observations must be an elevation, not depth.
+   * The water level observations start in 1983.
+   * The forcing data file (forcing.csv) left three columns are _Year_, _Month_ and _Day_. The columns are essential and must be in this order and named as such. 
+   * The forcing data file right three columns are _Rain_mm_, _FAO56_PET_mm_ and _Landuse_change_frac_. Theses columns can have any name and are the forcing data available for input to the time-series model.
+   * The forcing data file has the following requirements: a daily time step, no time-step gaps and the first data point many years before the first water level observation, which in this tutorial is 1983.
+   * The coordinates data file (coordinates.csv) must have the following three columns: _SiteID_, _Easting_ and _Northing_. The rows must list the location of all observation bores within the head .csv file and all columns within the forcing data .csv file and the _SiteID_ inputs must be identical to that within the respective files.
+  * The coordinates file easting and northing is, currently, only used when modelling pumping drawdown. For climate only models the coordinates can be any number.
+ 
 
 
 
 
-* **observed head **: The [head data file]()
+
 
 
 
