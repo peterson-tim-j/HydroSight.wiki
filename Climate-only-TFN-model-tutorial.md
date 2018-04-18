@@ -54,7 +54,7 @@ Now that the inputs and type of model are defined, the form of the [TFN](https:/
 6. Place the cursor within the column _Input Data_ to select which forcing time-series to weight using the Pearsons response function. When you do this, a white box should appear at the bottom that lists all input data from the forcing file plus all of the possible fluxes and state variables from the _"climateTransform_soilMoistureModels"_ function. Select the item _"climateTransform_soilMoistureModels : drainage normalised"_ to use the normalised free drainage daily time series.
 7. Click on the button "<" (see red "4" above) to push the set of model option back to the left hand table.
 8. Within the left hand table of models, use the checkbox to select the model you've been defining. 
-9. Click on the button _Build Selected Models_ to build the model. If successful, then the column Built Status_ will show _"Model built."_ 
+9. Click on the button _Build Selected Models_ to build the model. If successful, then the column _Built Status_ will show _"Model built."_ 
 
 ## Calibrating the Model
 
