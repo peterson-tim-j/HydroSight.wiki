@@ -67,11 +67,11 @@ To attempt to fit a model to the observed hydrograph, complete the calibration t
    1. The settings for each calibration method is shown as a separate tab. Only those calibration methods that are used in at least one of the selected models are active.
    2. For each calibration method, the settings are shown on the right. The default methods should produce a reasonably robust calibration.
    3. The buttons start the sequental calibration of all selected models. Note, the button _HPC Offload _ and _HPC Retrieval_ are only shown when _HydroSight_ is ran from within MatLab.
-   4. Once the calibration is started, the setting and parameters to be calibrated are shown followed by results from each iteration.
-
+   4. Once the calibration is started, the settings and parameters to be calibrated are shown followed by results from each iteration.
 
 ![Calibration GUI](https://user-images.githubusercontent.com/8623994/38987464-3a4ec5c0-4413-11e8-98ed-d37ae05da0f3.png) 
 
+5. To start the calibration, click on _Start calibration_. Importantly, global calibration requires 100,000s of model runs. Within _HydroSight_ this is undertaken using all of the CPUs on your PC. Despite this the calibration can take between multiple minutes and hours depending upon the PC and the model form.
 
 
 ## Assessing the Model Calibration
