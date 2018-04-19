@@ -67,7 +67,7 @@ In addition to the above table of outputs, detailed analysis of the calibrated m
 
 There is no receipt book for assessing the calibration of any environmental model. However, it is good practice to assess if the model can make reliably predict observations omitted from the calibration and if the internal mechanisms of the model are sensible. _HydroSight_ provides the tools for such analysis (and much more). Below, tools for the two aforementioned tasks are outlined. Used them to assess if the predictions are bias and if the internal model fluxes and stores are sensible.
 
-### Assess Model Prediction
+### Assess the Model Predictions
 
 The screenshot below shows the _Calib. Results_ tab. The red numbers denote the following three important aspects:
 
@@ -87,7 +87,7 @@ Using the _Calib. Results_ tab the following plots can be produced:
  * _Scatter plot of residuals vs obs_ : plots the observed water level vs residuals. Ideally, the residuals should show no relationship with the observed water level.
  * _Variogram of residuals_ : plots the temporal correlation in the residuals and fits an exponential model to the experimental variogram. Ideally, the fitted variogram curve should approach its maximum value after a short temporal duration. 
 
-### Assess Model Prediction
+### Assess the Model Fluxes
 
 The screenshot below shows the _Forcing Data_ tab. This tab allows examination of all model forcing data and, more importantly, all model fluxes such as those from a soil moisture model. The red numbers denote the following six important aspects:
 
