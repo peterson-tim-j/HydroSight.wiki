@@ -73,7 +73,29 @@ To attempt to fit a model to the observed hydrograph, complete the calibration t
 
 5. To start the calibration, click on _Start calibration_. Importantly, global calibration requires 100,000s of model runs. Within _HydroSight_ this is undertaken using all of the CPUs on your PC. Despite this the calibration can take between multiple minutes and hours depending upon the PC and the model form.
 
-
 ## Assessing the Model Calibration
+
+There is no receipt book for assessing the calibration of any environmental model. However, it is good practice to assess if the model can make reliably predict observations omitted from the calibration and if the internal mechanisms of the model are sensible. _HydroSight_ provides the tools for such analysis (and much more). Below, tools for the two aforementioned tasks are outlined. Used them to assess if the predictions are bias and if the internal model fluxes and stores are sensible.
+
+### Assess Model Prediction
+
+The screenshot below shows the _Calib. Results_ tab. The red numbers denote the following three important aspects:
+
+1. There are five tabs for exploring different aspects of the calibrated model.
+2. All of the observation data, calibration and prediction results are shown in the table. To save the data, right click inside the table and use the drop-down menu.
+3. The model fit to the observed hydrograph can be explored in many ways. The right drop-down allows for plotting of the results in many ways.
+
+![Calibration results tab](https://user-images.githubusercontent.com/8623994/38988947-64c4ac5c-4418-11e8-819d-46667fe1f1a2.png)
+
+### Assess Model Prediction
+
+The screenshot below shows the _Forcing Data_ tab. This tab allows examination of all model forcing data and, more importantly, all model fluxes such as those from a soil moisture model. The red numbers denote the following six important aspects:
+
+1. The forcing data shown in the table can be presented at various time-steps such as annual, monthly or daily, using the drop-down.
+2. When the forcing data is up-scaled from daily the up-scaling can be undertaken in many ways, for example the mean, miniumum or maximum value within the time-step can be calculated. Use this drop-down to explore a range of time-steps.
+3. The time span for the data shown in the table, and plotted, can be set using the text boxes. The format for the dates is DD/MM/YYYY.
+4. When the format for the forcing data table is decided upon, multiple types of plots can be produced. Use this drop-down to select a plot type.
+5. Each column within the forcing data table can be plotted. Use this drop-down to specify the data to be on the x-axis.
+6. Similar to item 5 above, the y-axis data can be specified using this drop-down. Once specified, click on _Build model_ to plot the data.
 
 ## Model Simulations
