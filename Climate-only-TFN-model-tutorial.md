@@ -63,9 +63,16 @@ To attempt to fit a model to the observed hydrograph, complete the calibration t
 2. Click on the tab _Model Calibration_. A model labeled _"Bore_6416"_, which was built above, should be listed within the calibration table and model bore ID and the start and end date of the observed hydrograph should be shown within columns 3 to 5.
 3. Set the start and end date of water level observations that are to be used in the calibration using columns _Calib. Start Date_ and _Calib. End date_. Selecting, say, a calibration end date prior to the end of the observed record omits the observations beyond this end date from the calibration. Importantly, once the calibration is complete _HydroSight_ predicts the omitted water level observations. This provides a valuable assessment of the model predictive reliability. In this step, change the calibration end date by placing the cursor in the cell. This should open a calender window. Use it to set the end date to 1st January 2009. This date was selected to assess if the calibrated model can predict the recharge event in 2010. 
 4. _HydroSight_ has multiple calibration schemes built in (see [HydroSight Calibration Schemes](https://github.com/peterson-tim-j/HydroSight/wiki/What-is-Calibration%3F#hydrosight-calibration-schemes)). Use the column _Calib. Method_ to set the method to _"SP-UCI".
-5. Select the model using the left checkbox and then click the button _Calibrate Selected Models_ to open the following calibration window.
+5. Select the model using the left checkbox and then click the button _Calibrate Selected Models_ to open the following calibration window. The above _HydroSight Model Calibration_ window allows the user to input settings for each calibration method and, once the calibration is running, to observe the iterations. Below is a summary the red labels items:
+   1. The settings for each calibration method is shown as a separate tab. Only those calibration methods that are used in at least one of the selected models are active.
+   2. For each calibration method, the settings are shown on the right. The default methods should produce a reasonably robust calibration.
+   3. The buttons start the sequental calibration of all selected models. Note, the button _HPC Offload _ and _HPC Retrieval_ are only shown when _HydroSight_ is ran from within MatLab.
+   4. Once the calibration is started, the setting and parameters to be calibrated are shown followed by results from each iteration.
+
 
 ![Calibration GUI](https://user-images.githubusercontent.com/8623994/38987464-3a4ec5c0-4413-11e8-98ed-d37ae05da0f3.png) 
+
+
 
 ## Assessing the Model Calibration
 
