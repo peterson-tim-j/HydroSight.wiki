@@ -58,6 +58,11 @@ Now that the inputs and type of model are defined, the form of the [TFN](https:/
 
 ## Calibrating the Model
 
+To attempt to fit a model to the observed hydrograph, complete the calibration tasks below:
+1. If you're unfamiliar with numerical calibration, please read [What is calibration?](https://github.com/peterson-tim-j/HydroSight/wiki/What-is-Calibration%3F).
+2. Click on the tab _Model Calibration_. A model labeled _"Bore_6416"_, which was built above, should be listed within the calibration table and model bore ID and the start and end date of the observed hydrograph should be shown within columns 3 to 5.
+3. 
+
 ## Assessing the Model Calibration
 
 ## Model Simulations
