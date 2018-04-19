@@ -17,7 +17,7 @@
 **[Time-series outlier detection](https://github.com/peterson-tim-j/HydroSight/wiki/Hydrograph-error-and-outlier-detection)**
 
 **[Time-series models](https://github.com/peterson-tim-j/HydroSight/wiki/Time-series-models)**
-<!
+<!---
   * [Transfer function noise model](https://github.com/peterson-tim-j/HydroSight/wiki/Transfer-function-noise-(TFN)-model)
     * [Weighting function](https://github.com/peterson-tim-j/HydroSight/wiki/Weighting-functions)
       * [Pearson's](https://github.com/peterson-tim-j/HydroSight/wiki/Pearson's-function)
@@ -25,7 +25,7 @@
     * [Forcing transform functions](https://github.com/peterson-tim-j/HydroSight/wiki/Forcing-transformation-functions)
       * [Soil moisture](https://github.com/peterson-tim-j/HydroSight/wiki/Soil-moisture-model)
       * [Soil moisture (2 layer)](https://github.com/peterson-tim-j/HydroSight/wiki/Soil-moisture-model-(2-layers))
->
+--->
   * [Exponential smoothing model](https://github.com/peterson-tim-j/HydroSight/wiki/Exponential-smoothing-model)
 
 **[Tutorials](https://github.com/peterson-tim-j/HydroSight/wiki/Tutorials)**
