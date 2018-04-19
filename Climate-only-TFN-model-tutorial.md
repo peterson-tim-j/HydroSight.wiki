@@ -61,7 +61,9 @@ Now that the inputs and type of model are defined, the form of the [TFN](https:/
 To attempt to fit a model to the observed hydrograph, complete the calibration tasks below:
 1. If you're unfamiliar with numerical calibration, please read [What is calibration?](https://github.com/peterson-tim-j/HydroSight/wiki/What-is-Calibration%3F).
 2. Click on the tab _Model Calibration_. A model labeled _"Bore_6416"_, which was built above, should be listed within the calibration table and model bore ID and the start and end date of the observed hydrograph should be shown within columns 3 to 5.
-3. 
+3. Set the start and end date of water level observations that are to be used in the calibration using columns _Calib. Start Date_ and _Calib. End date_. Selecting, say, a calibration end date prior to the end of the observed record omits the observations beyond this end date from the calibration. Importantly, once the calibration is complete _HydroSight_ predicts the omitted water level observations. This provides a valuable assessment of the model predictive reliability. In this step, change the calibration end date by placing the cursor in the cell. This should open a calender window. Use it to set the end date to 1st January 2009. This date was selected to assess if the calibrated model can predict the recharge event in 2010. 
+
+Importantly, the omitted data provides an independent assessment of the 
 
 ## Assessing the Model Calibration
 
