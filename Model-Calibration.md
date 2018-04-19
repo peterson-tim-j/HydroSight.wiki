@@ -61,14 +61,23 @@ The calibration time can also be reduced by offloading the calibration to a high
  details. Note, the AIC is calculated using the least squares estimate of the liklihood function.
  * _Eval. Period AIC_ : The Akaike information criterion during the evaluation period.
 
- In addition to the above table of outputs, detailed outputs can be shown in the right-hand pane. The available outputs are detailed below. To access these outputs, select the required output from the right-hand drop-down menu and then place the cursor in a cell for the required model.
- 
-** TO DO: ** detail the new calibration analysis windows and add a screenshot of a GUI. When doing this place the list below as a sub-item.
+In addition to the above table of outputs, detailed analysis of the calibrated model can be undertaken using the right-hand pane. Below is a discussion of these analysis tools.
 
- * _Data & residuals_ : table of estimated water level and noise. The table
- can be selected and copied and pasted into, say, Excel.
- * _Parameter values_ : the optimal calibrated parameter values.
- * _Derived Variables_ : derived variables specific to the model type.
+## Assessing the Model Calibration
+
+There is no receipt book for assessing the calibration of any environmental model. However, it is good practice to assess if the model can make reliably predict observations omitted from the calibration and if the internal mechanisms of the model are sensible. _HydroSight_ provides the tools for such analysis (and much more). Below, tools for the two aforementioned tasks are outlined. Used them to assess if the predictions are bias and if the internal model fluxes and stores are sensible.
+
+### Assess Model Prediction
+
+The screenshot below shows the _Calib. Results_ tab. The red numbers denote the following three important aspects:
+
+1. There are five tabs for exploring different aspects of the calibrated model.
+2. All of the observation data, calibration and prediction results are shown in the table. To save the data, right click inside the table and use the drop-down menu.
+3. The model fit to the observed hydrograph can be explored in many ways. The right drop-down allows for plotting of the results in many ways.
+
+![Calibration results tab](https://user-images.githubusercontent.com/8623994/38988947-64c4ac5c-4418-11e8-819d-46667fe1f1a2.png)
+
+Using the _Calib. Results_ tab the following plots can be produced: 
  * _Simulation time series plot_ : plot of the simulated and observed
  head.
  * _Residuals time series plot_ : scatter plot of the observed minus estimated water level. These should be randomly distributed, have a mean of zero and have no temporal trend.
@@ -77,3 +86,16 @@ The calibration time can also be reduced by offloading the calibration to a high
  * _Scatter plot of obs. vs model_ : plots the calibration period observed vs simulated water level. The points should be centred around the 1:1 line and have a similar spread along the 1:1 line.
  * _Scatter plot of residuals vs obs_ : plots the observed water level vs residuals. Ideally, the residuals should show no relationship with the observed water level.
  * _Variogram of residuals_ : plots the temporal correlation in the residuals and fits an exponential model to the experimental variogram. Ideally, the fitted variogram curve should approach its maximum value after a short temporal duration. 
+
+### Assess Model Prediction
+
+The screenshot below shows the _Forcing Data_ tab. This tab allows examination of all model forcing data and, more importantly, all model fluxes such as those from a soil moisture model. The red numbers denote the following six important aspects:
+
+1. The forcing data shown in the table can be presented at various time-steps such as annual, monthly or daily, using the drop-down.
+2. When the forcing data is up-scaled from daily the up-scaling can be undertaken in many ways, for example the mean, miniumum or maximum value within the time-step can be calculated. Use this drop-down to explore a range of time-steps.
+3. The time span for the data shown in the table, and plotted, can be set using the text boxes. The format for the dates is DD/MM/YYYY.
+4. When the format for the forcing data table is decided upon, multiple types of plots can be produced. Use this drop-down to select a plot type.
+5. Each column within the forcing data table can be plotted. Use this drop-down to specify the data to be on the x-axis.
+6. Similar to item 5 above, the y-axis data can be specified using this drop-down. Once specified, click on _Build model_ to plot the data.
+
+![Calibration forcing data analysis window](https://user-images.githubusercontent.com/8623994/38989396-1afc37a0-441a-11e8-8bbc-d04d99b3a022.png)
