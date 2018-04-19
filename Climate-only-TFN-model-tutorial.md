@@ -98,4 +98,6 @@ The screenshot below shows the _Forcing Data_ tab. This tab allows examination o
 5. Each column within the forcing data table can be plotted. Use this drop-down to specify the data to be on the x-axis.
 6. Similar to item 5 above, the y-axis data can be specified using this drop-down. Once specified, click on _Build model_ to plot the data.
 
+![Calibration forcing data analysis window](https://user-images.githubusercontent.com/8623994/38989396-1afc37a0-441a-11e8-8bbc-d04d99b3a022.png)
+
 ## Model Simulations
