@@ -2,11 +2,11 @@
 This tutorial presents the steps for build a time-series model of a groundwater hydrograph using a [transfer function noise](https://github.com/peterson-tim-j/HydroSight/wiki/Transfer-function-noise-(TFN)-model) time-series model where the groundwater level elevation is only influenced by rainfall and evaporation. The tutorial uses data from an example model built into the _HydroSight_ [GUI](https://github.com/peterson-tim-j/HydroSight/wiki/Graphical-interface), specifically [Bourke Flat](https://goo.gl/maps/URsQA5iv5rL2). Follow this tutorial to build your own model using this data, or alternatively use the _HydroSight_ GUI example titled _TFN Model - Landuse change_ to inspect the complete model.
 
 The major steps are:
-1. [preparing the input data](https://github.com/peterson-tim-j/HydroSight/wiki/Climate-only-TFN-model-tutorial#the-input-data);
-2. [building the TFN model](https://github.com/peterson-tim-j/HydroSight/wiki/Climate-only-TFN-model-tutorial#building-the-model);
-3. calibrating the built model;
-4. using the calibration results to assess the reliability of the model;
-5. using the model to perform simulations.
+1. [Preparing the input data](https://github.com/peterson-tim-j/HydroSight/wiki/Climate-only-TFN-model-tutorial#the-input-data): for input the time-series modelling. 
+2. [Building the TFN model](https://github.com/peterson-tim-j/HydroSight/wiki/Climate-only-TFN-model-tutorial#building-the-model): by inputting the input data files, selecting the bore to model and defining the form of the model.
+3. [Calibrating the model](https://github.com/peterson-tim-j/HydroSight/wiki/Climate-only-TFN-model-tutorial#calibrating-the-model): by automatically tuning the model parameters to best first the observed hydrograph.
+4. [Assessing the calibrated model](https://github.com/peterson-tim-j/HydroSight/wiki/Climate-only-TFN-model-tutorial#assessing-the-model-calibration): to determine if the model results, and predictions, can be deemed acceptable. 
+5. [Perform simulations](https://github.com/peterson-tim-j/HydroSight/wiki/Climate-only-TFN-model-tutorial#model-simulations): using the calibrated model to, say, interpolate infrequent water level observations or explore different climate scenarios.
 
 In the following each of these steps is detailed.
 
