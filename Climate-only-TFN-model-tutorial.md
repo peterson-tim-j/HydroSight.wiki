@@ -77,7 +77,7 @@ To attempt to fit a model to the observed hydrograph, complete the calibration t
 
 There is no receipt book for assessing the calibration of any environmental model. However, it is good practice to assess if the model can make reliably predict observations omitted from the calibration and if the internal mechanisms of the model are sensible. _HydroSight_ provides the tools for such analysis (and much more). Below, tools for the two aforementioned tasks are outlined. Used them to assess if the predictions are bias and if the internal model fluxes and stores are sensible.
 
-### Assess Model Prediction
+### Assess the Model Predictions
 
 The screenshot below shows the _Calib. Results_ tab. The red numbers denote the following three important aspects:
 
@@ -87,7 +87,7 @@ The screenshot below shows the _Calib. Results_ tab. The red numbers denote the 
 
 ![Calibration results tab](https://user-images.githubusercontent.com/8623994/38988947-64c4ac5c-4418-11e8-819d-46667fe1f1a2.png)
 
-### Assess Model Prediction
+### Assess the Model Fluxes
 
 The screenshot below shows the _Forcing Data_ tab. This tab allows examination of all model forcing data and, more importantly, all model fluxes such as those from a soil moisture model. The red numbers denote the following six important aspects:
 
