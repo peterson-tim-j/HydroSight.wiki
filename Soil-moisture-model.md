@@ -11,7 +11,10 @@ The soil moisture model is defined by the following ordinary differential equati
 | Parameter Symbol | Parameter Decription | Defaault Value | Default Calibrated?|
 |------------------|----------------------|----------------|-------------------|
 |_SMSC_            |                      |                |                   |
-|:alpha            |                      |                |                   |
+|α            |                      |                |                   |
+|β            |                      |                |                  |
+|γ            |                      |                |                  |
+
 
 
 
