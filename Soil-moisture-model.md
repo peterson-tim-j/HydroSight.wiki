@@ -2,9 +2,18 @@
 
 This page details the [TFN](https://github.com/peterson-tim-j/HydroSight/wiki/Transfer-function-noise-(TFN)-model) forcing transformation function named _climateTransform_soilMoistureModels_. It is a generalised vertically lumped 1-D   soil moisture model. It is used to transform daily climate data for use in the transfer noise function groundwater time-series model. 
 
+## Equation Details
+
 The soil moisture model is defined by the following ordinary differential equation (Kavetski et al. 2006) and the following soil fluxes/data can be used in the time-series modelling. See Peterson and  Western (2014) for details and recommendations on the form of the soil  model to adopt.
 
  ![Soil model equation](https://user-images.githubusercontent.com/8623994/39079305-ea2dc1c4-455a-11e8-9cc2-bdff3003b228.png)
+
+| Parameter Symbol | Parameter Decription | Defaault Value | Default Calibrated?|
+|------------------|----------------------|----------------|-------------------|
+|_SMSC_            |                      |                |                   |
+|_SMSC_            |                      |                |                   |
+
+
 
  <html>
  <table border=1>
