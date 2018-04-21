@@ -8,7 +8,7 @@ The soil moisture model is defined by the following ordinary differential equati
 
  ![Soil model equation](https://user-images.githubusercontent.com/8623994/39079305-ea2dc1c4-455a-11e8-9cc2-bdff3003b228.png)
 
-| Parameter Symbol | Parameter Decription | Defaault Value | Default Calibrated?|
+| Equation Symbol | Description | Default Value | Default Calibrated?|
 |------------------|----------------------|----------------|-------------------|
 |_SMSC_            |                      |                |                   |
 |α            |                      |                |                   |
