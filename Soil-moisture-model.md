@@ -25,8 +25,10 @@ The soil moisture model also has parameters which do not appear in the above dif
 
 The length units of all parameters are equal to that of the input precipitation and the time units are days. The parameter ranges have been developed for units of _mm_.
 
-| Parameter Symbol | Description | Physical Range |Default Value | Default Calibrated?|
-|------------------|-------------|-------|----------------|-------------------|
+The table below details each parameter able to be controlled by the user, its physical range, the physical range when transformed to a scale amenable to efficient calibration (transform was log10), transformed initial value and if it calibrated by default within the [_HydroSight_ GUI](https://github.com/peterson-tim-j/HydroSight/wiki/Graphical-interface).
+
+| Parameter Symbol | Description | Physical Range <br/>(Transformed range)| Transformed Default Value | Default Calibrated?| 
+|------------------|-------------|----------------|-------------------|------|
 |_S<sub>initialfrac</sub>_|The initial soil moisture [-], expressed as a fraction of _SMSC_.|_S<sub>initialfrac</sub>_<=1|0.5|No|
 |_k<sub>inf</sub>_|The maximum daily infiltration rate [L/T].|10<_k<sub>inf</sub>_<=Inf|Inf| No|
 |_SMSC_| The maximum soil moisture capacity [L] | 10<_SMSC_<1000|                   | Yes|
