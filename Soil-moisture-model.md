@@ -19,8 +19,8 @@ The soil moisture model is defined by the following ordinary differential equati
 
 | Parameter Symbol | Description | Range |Default Value | Default Calibrated?|
 |------------------|-------------|-------|----------------|-------------------|
-|_S<sub>initialfrac</sub>_|The initial soil moisture, expressed as a fraction of 0<=_SMSC_.|_S<sub>initialfrac</sub>_<=1|0.5|No|
-|_k<sub>inf</sub>_|                      |                |                   |
+|_S<sub>initialfrac</sub>_|The initial soil moisture [-], expressed as a fraction of _SMSC_.|_S<sub>initialfrac</sub>_<=1|0.5|No|
+|_k<sub>inf</sub>_|The maximum daily infiltration rate [L/T].|0<_k<sub>inf</sub>_<=Inf|Inf| No|
 |_SMSC_            |                      |                |                   |
 |α            |                      |                |                   |
 |β            |                      |                |                  |
