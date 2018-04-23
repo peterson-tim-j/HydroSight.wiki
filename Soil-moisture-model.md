@@ -2,9 +2,10 @@
 
 This page details the [TFN](https://github.com/peterson-tim-j/HydroSight/wiki/Transfer-function-noise-(TFN)-model) forcing transformation function named _climateTransform_soilMoistureModels_. It is a generalised vertically lumped 1-D   soil moisture model. It is used to transform daily climate data for use in the transfer noise function groundwater time-series model. Below are the following sections:
 
-* [[Soil Moisture Equation]]
-* [[Soil Moisture Model Parameters]]
-* [[Soil Moisture Fluxes]]
+* [Soil Moisture Equation](https://github.com/peterson-tim-j/HydroSight/wiki/Soil-moisture-model#soil-moisture-equation)
+* [Soil Moisture Model Parameters](https://github.com/peterson-tim-j/HydroSight/wiki/Soil-moisture-model#soil-moisture-model-parameters)
+* [Soil Moisture Fluxes](https://github.com/peterson-tim-j/HydroSight/wiki/Soil-moisture-model#soil-moisture-fluxes)
+* [Simulating Land Cover Types]
 
 ## Soil Moisture Equation
 
@@ -61,7 +62,7 @@ The following soil fluxes/data can be used in the time-series modelling.
  </table>
  </html>
 
-
+### Simulating Land Cover Types
  The soil moisture model can also be used to simulate the impacts from
  different vegetation; for example, trees and pastures. This is achieved
  by simulating a soil store for upto two land types and then weighting
