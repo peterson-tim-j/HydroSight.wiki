@@ -4,9 +4,11 @@ This page details the [TFN](https://github.com/peterson-tim-j/HydroSight/wiki/Tr
 
 ## Equation Details
 
-The soil moisture model is defined by the following ordinary differential equation (Kavetski et al. 2006) and the following soil fluxes/data can be used in the time-series modelling. See Peterson and  Western (2014) for details and recommendations on the form of the soil  model to adopt.
+The soil moisture model is defined by the following ordinary differential equation (adapted from Kavetski et al. 2006): 
 
  ![Soil model equation](https://user-images.githubusercontent.com/8623994/39079305-ea2dc1c4-455a-11e8-9cc2-bdff3003b228.png)
+
+The equation contains one state variable and requires the input of two daily meteorological time series. The table below details each of the equation variables.
 
 | Equation Variable | Description |
 |------------------|----------------------|
@@ -16,6 +18,9 @@ The soil moisture model is defined by the following ordinary differential equati
 |_P_|The daily precipitation rate [L/T]. This should be the precipitation at a location thought to be driving the aquifer recharge.|
 |_PET_|The daily areal potential evapotranspiration rate [L/T]. This should be the PET at a location thought to be influencing the recharge.|
 
+The soil moisture equation requires six parameters but only the parameter _SMSC_ must be calibrated. The other parameters can be fixed (i.e. not calibrated) or calibrated. This allows considerable flexibility in the complexity of the soil model. For example, fixing α to 0 simulates all precipitation<_k<sub>inf</sub>_  as being infiltrated. Alternatively, fixing α to 1 simulates infiltration as a function of catchment wetness so that as the catchment wets up, infiltration declines. This flexibility allows the user to explore hypothesis for the vadose zone mechanisms driving the observed groundwater level dynamics.
+
+Furthermore, 
 
 | Parameter Symbol | Description | Range |Default Value | Default Calibrated?|
 |------------------|-------------|-------|----------------|-------------------|
@@ -27,6 +32,7 @@ The soil moisture model is defined by the following ordinary differential equati
 |γ            |                      |                |                  |
 
 
+The following soil fluxes/data can be used in the time-series modelling.
 
  <html>
  <table border=1>
