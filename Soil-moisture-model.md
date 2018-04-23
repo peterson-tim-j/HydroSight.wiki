@@ -10,14 +10,14 @@ The soil moisture model is defined by the following ordinary differential equati
 
 | Equation Variable | Description |
 |------------------|----------------------|
-|_S_            |The soil moisture at time _t_ [L]. The units are those of the input precipitation. In solving the differential equation, the initial value equals _SMSC_* _S<sub>initialfrac</sub>_ |
+|_S_            |The soil moisture at time _t_ [L]. The units are those of the input precipitation. In solving the differential equation, the initial value equals _SMSC_* _S<sub>initialfrac</sub>_. The solver also applies the constraint 0<=_S_<=_SMSC_, which when _S_=_SMSC, precipitation produces [saturated excess runoff](https://en.wikipedia.org/wiki/Surface_runoff).|
 |_t_            |Time [T]. The differential equation is solved in continuous time, but solutions are reported at the end of each day.|
-|_P<sub>inf</sub>_|The precipitation available for infiltration [L/T]. That is, the minimum of the daily precipitation rate and the maximum infiltration rate, _k<sub>inf</sub>_ |
+|_P<sub>inf</sub>_|The precipitation available for infiltration [L/T]. That is, the minimum of the daily precipitation rate and the maximum infiltration rate, _k<sub>inf</sub>_. When _P_>_k<sub>inf</sub>_, [infiltration excess runoff](https://en.wikipedia.org/wiki/Surface_runoff) occurs.|
 |_P_|The daily precipitation rate [L/T]. This should be the precipitation at a location thought to be driving the aquifer recharge.|
 |_PET_|The daily areal potential evapotranspiration rate [L/T]. This should be the PET at a location thought to be influencing the recharge.|
 
 
-| Equation Symbol | Description | Default Value | Default Calibrated?|
+| Parameter Symbol | Description | Default Value | Default Calibrated?|
 |------------------|----------------------|----------------|-------------------|
 |_S<sub>initialfrac</sub>_|                      |                |                   |
 |_k<sub>inf</sub>_|                      |                |                   |
