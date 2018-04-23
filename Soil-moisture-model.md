@@ -17,9 +17,9 @@ The soil moisture model is defined by the following ordinary differential equati
 |_PET_|The daily areal potential evapotranspiration rate [L/T]. This should be the PET at a location thought to be influencing the recharge.|
 
 
-| Parameter Symbol | Description | Default Value | Default Calibrated?|
+| Parameter Symbol | Description | Range |Default Value | Default Calibrated?|
 |------------------|----------------------|----------------|-------------------|
-|_S<sub>initialfrac</sub>_|                      |                |                   |
+|_S<sub>initialfrac</sub>_|The initial soil moisture, expressed as a fraction of 0<=_SMSC_.|_S<sub>initialfrac</sub>_<=1|0.5|No|
 |_k<sub>inf</sub>_|                      |                |                   |
 |_SMSC_            |                      |                |                   |
 |α            |                      |                |                   |
