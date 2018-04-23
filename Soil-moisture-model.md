@@ -8,20 +8,23 @@ The soil moisture model is defined by the following ordinary differential equati
 
  ![Soil model equation](https://user-images.githubusercontent.com/8623994/39079305-ea2dc1c4-455a-11e8-9cc2-bdff3003b228.png)
 
+| Equation Variable | Description |
+|------------------|----------------------|
+|_S_            |The soil moisture at time _t_ [L]. The units are those of the input precipitation. In solving the differential equation, the initial value equals _SMSC_* _S<sub>initialfrac</sub>_ |
+|_t_            |Time [T]. The differential equation is solved in continuous time, but solutions are reported at the end of each day.|
+|_P<sub>inf</sub>_|The precipitation available for infiltration [L/T]. That is, the minimum of the daily precipitation rate and the maximum infiltration rate, _k<sub>inf</sub>_ |
+|_P_|The daily precipitation rate [L/T]. This should be the precipitation at a location thought to be driving the aquifer recharge.|
+|_PET_|The daily areal potential evapotranspiration rate [L/T]. This should be the PET at a location thought to be influencing the recharge.|
+
+
 | Equation Symbol | Description | Default Value | Default Calibrated?|
 |------------------|----------------------|----------------|-------------------|
-|_S_            |                      |                |                   |
-|_t_            |                      |                |                   |
-|_P<sub>inf</sub>_|                      |                |                   |
-|_P_|                      |                |                   |
-|_PET_|                      |                |                   |
-|_S<sub>initial</sub>_|                      |                |                   |
+|_S<sub>initialfrac</sub>_|                      |                |                   |
 |_k<sub>inf</sub>_|                      |                |                   |
 |_SMSC_            |                      |                |                   |
 |α            |                      |                |                   |
 |β            |                      |                |                  |
 |γ            |                      |                |                  |
-
 
 
 
