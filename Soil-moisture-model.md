@@ -25,15 +25,15 @@ The soil moisture model also has parameters which do not appear in the above dif
 
 The length units of all parameters are equal to that of the input precipitation and the time units are days. The parameter ranges have been developed for units of _mm_.
 
-The table below details each parameter able to be controlled by the user, its physical range, the physical range when transformed to a scale amenable to efficient calibration (transform was log10), transformed initial value and if it calibrated by default within the [_HydroSight_ GUI](https://github.com/peterson-tim-j/HydroSight/wiki/Graphical-interface).
+The table below details each parameter able to be controlled by the user, its physical range, the physical range when transformed to a scale amenable to efficient calibration (note, the transform was log10 and the transform range is only shown below for only those parameters that were transformed), transformed initial value and if it calibrated by default within the [_HydroSight_ GUI](https://github.com/peterson-tim-j/HydroSight/wiki/Graphical-interface).
 
 | Parameter <br/>Symbol | Description | Physical Range <br/>(Transformed Range)| Transformed <br/> Default Value | Default <br/>Calibrated?| 
 |------------------|-------------|----------------|-------------------|------|
 |_S<sub>initialfrac</sub>_|The initial soil moisture [-], expressed as a fraction of _SMSC_.|_S<sub>initialfrac</sub>_<=1|0.5|No|
 |_k<sub>inf</sub>_|The maximum daily infiltration rate [L/T].|10<_k<sub>inf</sub>_<=Inf|Inf| No|
-|_SMSC_| The maximum soil moisture capacity [L] | 10<_SMSC_<1000|                   | Yes|
-|α            |                      |                |                   |
-|β            |                      |                |                  |
+|_SMSC_| The maximum soil moisture capacity [L] | 10<=_SMSC_<=1000 <br/>(1<=_SMSC_<=3)|2| Yes|
+|α|Power term controlling the fraction of precipitation available for infiltration, which is conceptualised as the catchment wetness. A value of zero causes all precipitation to be available for infiltration. |0<=α<=Inf|0|No|
+|β|Power term controlling the drainage response of the soil to moisture. A large transformed value (eg 2) simulates drainage to have a threshold-like response where drainage only occurs when the soil is _wet_.|1<=β<=Inf <br/>0<=β<=Inf|0.5|Yes|
 |γ            |                      |                |                  |
 |f_<sub>bypass</sub> | Fraction of runoff that goes to bypass drainage.|0<=f_<sub>bypass</sub><=1 | |
 |f_<sub>interflow</sub>| Fraction of free drainage going to interflow.|0<=f_<sub>interflow</sub><=1| |
