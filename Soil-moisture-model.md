@@ -5,7 +5,7 @@ This page details the [TFN](https://github.com/peterson-tim-j/HydroSight/wiki/Tr
 * [Soil Moisture Equation](https://github.com/peterson-tim-j/HydroSight/wiki/Soil-moisture-model#soil-moisture-equation)
 * [Soil Moisture Model Parameters](https://github.com/peterson-tim-j/HydroSight/wiki/Soil-moisture-model#soil-moisture-model-parameters)
 * [Soil Moisture Fluxes](https://github.com/peterson-tim-j/HydroSight/wiki/Soil-moisture-model#soil-moisture-fluxes)
-* [Simulating Land Cover Types]
+* [Simulating Land Cover Types](https://github.com/peterson-tim-j/HydroSight/wiki/Soil-moisture-model#simulating-land-cover-types)
 
 ## Soil Moisture Equation
 
