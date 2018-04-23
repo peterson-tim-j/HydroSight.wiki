@@ -29,8 +29,8 @@ The table below details each parameter able to be controlled by the user, its ph
 
 | Param.| Description | Range <br/>(Transformed)| Default<br/> Value | Default <br/>Calibrated?| 
 |------------------|-------------|----------------|-------------------|------|
-|_S<sub>initialfrac</sub>_|The initial soil moisture [-], expressed as a fraction of _SMSC_.|_S<sub>initialfrac</sub>_<=1|0.5|No|
 |_SMSC_|The maximum soil moisture capacity [L] | 10<=_SMSC_<=1000 <br/>(1<=_SMSC_<=3)|2| Yes|
+|_S<sub>initialfrac</sub>_|The initial soil moisture [-], expressed as a fraction of _SMSC_.|_S<sub>initialfrac</sub>_<=1|0.5|No|
 |_k<sub>inf</sub>_|The maximum daily infiltration rate [L/T].|10<_k<sub>inf</sub>_<=Inf|Inf| No|
 |_k<sub>sat</sub>_|The maximum vertical soil conductivity [L/T] (i.e as saturation) | 10<=_k<sub>sat</sub>_<=10,000 <br/>(1<=_k<sub>sat</sub>_<=4)|1| Yes|
 |f<sub>bypass</sub> | Fraction of runoff that goes to bypass drainage.|0<=f<sub>bypass</sub><=1|0|No|
