@@ -27,7 +27,7 @@ The length units of all parameters are equal to that of the input precipitation 
 
 The table below details each parameter able to be controlled by the user, its physical range, the physical range when transformed to a scale amenable to efficient calibration (note, the transform was log10 and the transform range is only shown below for only those parameters that were transformed), transformed initial value and if it calibrated by default within the [_HydroSight_ GUI](https://github.com/peterson-tim-j/HydroSight/wiki/Graphical-interface).
 
-| Param.| Description | Range <br/>(Range)| Transformed <br/> Default Value | Default <br/>Calibrated?| 
+| Param.| Description | Range <br/>(Transformed)| Default<br/> Value | Default <br/>Calibrated?| 
 |------------------|-------------|----------------|-------------------|------|
 |_S<sub>initialfrac</sub>_|The initial soil moisture [-], expressed as a fraction of _SMSC_.|_S<sub>initialfrac</sub>_<=1|0.5|No|
 |_k<sub>inf</sub>_|The maximum daily infiltration rate [L/T].|10<_k<sub>inf</sub>_<=Inf|Inf| No|
