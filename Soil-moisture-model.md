@@ -30,13 +30,14 @@ The table below details each parameter able to be controlled by the user, its ph
 | Param.| Description | Range <br/>(Transformed)| Default<br/> Value | Default <br/>Calibrated?| 
 |------------------|-------------|----------------|-------------------|------|
 |_S<sub>initialfrac</sub>_|The initial soil moisture [-], expressed as a fraction of _SMSC_.|_S<sub>initialfrac</sub>_<=1|0.5|No|
-|_k<sub>inf</sub>_|The maximum daily infiltration rate [L/T].|10<_k<sub>inf</sub>_<=Inf|Inf| No|
 |_SMSC_|The maximum soil moisture capacity [L] | 10<=_SMSC_<=1000 <br/>(1<=_SMSC_<=3)|2| Yes|
+|_k<sub>inf</sub>_|The maximum daily infiltration rate [L/T].|10<_k<sub>inf</sub>_<=Inf|Inf| No|
+|_k<sub>sat</sub>_|The maximum vertical soil conductivity [L/T] (i.e as saturation) | 10<=_k<sub>sat</sub>_<=10,000 <br/>(1<=_k<sub>sat</sub>_<=4)|1| Yes|
+|f_<sub>bypass</sub> | Fraction of runoff that goes to bypass drainage.|0<=f_<sub>bypass</sub><=1|0|No|
+|f_<sub>interflow</sub>| Fraction of free drainage going to interflow.|0<=f_<sub>interflow</sub><=1|0|No|
 |α|Power term controlling the fraction of precipitation available for infiltration, which is conceptualised as the catchment wetness. A value of zero causes all precipitation to be available for infiltration. |0<=α<=Inf|0|No|
 |β|Power term controlling the drainage response of the soil to moisture. A large transformed value (eg 2) simulates drainage to have a threshold-like response where drainage only occurs when the soil is _wet_.|1<=β<=Inf <br/>0<=β<=Inf|0.5|Yes|
 |γ|Power term controlling the fraction of PET available for soil evapotranspiration. A transformed value of zero produces a linear relationship between PET and model soil ET.|0.01<=γ<=100<br/>-2<=γ<=2|0|No|
-|f_<sub>bypass</sub> | Fraction of runoff that goes to bypass drainage.|0<=f_<sub>bypass</sub><=1|0|No|
-|f_<sub>interflow</sub>| Fraction of free drainage going to interflow.|0<=f_<sub>interflow</sub><=1|0|No|
 
 ## Soil Moisture Fluxes
 
