@@ -2,7 +2,7 @@
 
 This page details the [TFN](https://github.com/peterson-tim-j/HydroSight/wiki/Transfer-function-noise-(TFN)-model) forcing transformation function named _climateTransform_soilMoistureModels_. It is a generalised vertically lumped 1-D   soil moisture model. It is used to transform daily climate data for use in the transfer noise function groundwater time-series model. 
 
-## Equation Details
+## Soil Moisture Equation
 
 The soil moisture model is defined by the following ordinary differential equation (adapted from Kavetski et al. 2006): 
 
@@ -18,19 +18,23 @@ The equation contains one state variable and requires the input of two daily met
 |_P_|The daily precipitation rate [L/T]. This should be the precipitation at a location thought to be driving the aquifer recharge.|
 |_PET_|The daily areal potential evapotranspiration rate [L/T]. This should be the PET at a location thought to be influencing the recharge.|
 
+## Soil Moisture Parameters
 The soil moisture equation requires six parameters but only the parameter _SMSC_ must be calibrated. The other parameters can be fixed (i.e. not calibrated) or calibrated. This allows considerable flexibility in the complexity of the soil model. For example, fixing α to 0 simulates all precipitation<_k<sub>inf</sub>_  as being infiltrated. Alternatively, fixing α to 1 simulates infiltration as a function of catchment wetness so that as the catchment wets up, infiltration declines. This flexibility allows the user to explore hypothesis for the vadose zone mechanisms driving the observed groundwater level dynamics.
 
-Furthermore, 
+The soil moisture model also has parameters which do not appear in the above differential equation but do control the calculation of the fluxes from the model (denote by * in the table below). For example, the free-drainage may occur by soil matrix flow and preferential flow of runoff re-routed to recharge. 
 
 | Parameter Symbol | Description | Range |Default Value | Default Calibrated?|
 |------------------|-------------|-------|----------------|-------------------|
 |_S<sub>initialfrac</sub>_|The initial soil moisture [-], expressed as a fraction of _SMSC_.|_S<sub>initialfrac</sub>_<=1|0.5|No|
-|_k<sub>inf</sub>_|The maximum daily infiltration rate [L/T].|0<_k<sub>inf</sub>_<=Inf|Inf| No|
-|_SMSC_            |                      |                |                   |
+|_k<sub>inf</sub>_|The maximum daily infiltration rate [L/T].|10<_k<sub>inf</sub>_<=Inf|Inf| No|
+|_SMSC_| The maximum soil moisture capacity [L] | 10<_SMSC_<1000|                   | Yes|
 |α            |                      |                |                   |
 |β            |                      |                |                  |
 |γ            |                      |                |                  |
+|f_<sub>bypass</sub> | Fraction of runoff that goes to bypass drainage.|0<=f_<sub>bypass</sub><=1 | |
+|f_<sub>interflow</sub>| Fraction of free drainage going to interflow.|0<=f_<sub>interflow</sub><=1| |
 
+## Soil Moisture Fluxes
 
 The following soil fluxes/data can be used in the time-series modelling.
 
