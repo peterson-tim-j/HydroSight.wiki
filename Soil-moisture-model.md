@@ -63,14 +63,5 @@ The following soil fluxes/data can be used in the time-series modelling.
  </html>
 
 ### Simulating Land Cover Types
- The soil moisture model can also be used to simulate the impacts from
- different vegetation; for example, trees and pastures. This is achieved
- by simulating a soil store for upto two land types and then weighting
- required flux from each soil model by an input time series of the
- fraction of the second land type. A challange with the input time series 
- of land cover is, however, that while the fraction of, say, land
- data clearing over time may be known the fraction of the catchment area
- cleared that influences a bore hydrograph is unknown. To address this,
- the modelling also include a parameter 'treeArea_frac' for the fraction
- of the second land cover (notially trees) that is influencing the bore.
+The soil moisture model can also be used to simulate the impacts from different vegetation; for example, trees and pastures. This is achieved by simulating a soil store for upto two land types and then weighting required flux from each soil model by an input time series of the fraction of the second land type. A challange with the input time series of land cover is, however, that while the fraction of, say, land data clearing over time may be known the fraction of the catchment area cleared that influences a bore hydrograph is unknown. To address this, the modelling also include a parameter 'treeArea_frac' for the fraction of the second land cover (notially trees) that is influencing the bore.
    
