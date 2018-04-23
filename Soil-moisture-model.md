@@ -12,11 +12,11 @@ The soil moisture model is defined by the following ordinary differential equati
 |------------------|----------------------|----------------|-------------------|
 |_S_            |                      |                |                   |
 |_t_            |                      |                |                   |
-|_P<sup>inf<\sub>_|                      |                |                   |
+|_P<sub>inf<\sub>_|                      |                |                   |
 |_P_|                      |                |                   |
 |_PET_|                      |                |                   |
-|_S<sup>initial<\sub>_|                      |                |                   |
-|_k<sup>inf<\sub>_|                      |                |                   |
+|_S<sub>initial<\sub>_|                      |                |                   |
+|_k<sub>inf<\sub>_|                      |                |                   |
 |_SMSC_            |                      |                |                   |
 |α            |                      |                |                   |
 |β            |                      |                |                  |
