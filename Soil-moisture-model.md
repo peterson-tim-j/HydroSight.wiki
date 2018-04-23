@@ -23,7 +23,9 @@ The soil moisture equation requires six parameters but only the parameter _SMSC_
 
 The soil moisture model also has parameters which do not appear in the above differential equation but do control the calculation of the fluxes from the model (denote by * in the table below). For example, the free-drainage may occur by soil matrix flow and preferential flow of runoff re-routed to recharge. 
 
-| Parameter Symbol | Description | Range |Default Value | Default Calibrated?|
+The length units of all parameters are equal to that of the input precipitation and the time units are days. The parameter ranges have been developed for units of _mm_.
+
+| Parameter Symbol | Description | Physical Range |Default Value | Default Calibrated?|
 |------------------|-------------|-------|----------------|-------------------|
 |_S<sub>initialfrac</sub>_|The initial soil moisture [-], expressed as a fraction of _SMSC_.|_S<sub>initialfrac</sub>_<=1|0.5|No|
 |_k<sub>inf</sub>_|The maximum daily infiltration rate [L/T].|10<_k<sub>inf</sub>_<=Inf|Inf| No|
