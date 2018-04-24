@@ -10,7 +10,7 @@ This page details the [TFN](https://github.com/peterson-tim-j/HydroSight/wiki/Tr
 ## Soil Moisture Equation
 The soil moisture model can be used to simulate one soil moisture store or two parallel soil stores; which each represent different land cover types and can be used to simulate land cover change. Below is a diagram illustrating the one store model (left) and the two parallel store model; at the bottom of which is an equation showing how a flux from the two parallel stores is aggregated to a single flux.
 
-![Soil moisture model diagram](https://user-images.githubusercontent.com/8623994/39169558-a69ed1c2-47db-11e8-88f1-cbed6e99604b.png)
+![Soil moisture model diagram](https://user-images.githubusercontent.com/8623994/39183229-b06e1682-4802-11e8-932a-4ab3d608c7e0.png)
 
 The single store soil moisture model is defined by the following ordinary differential equation (adapted from Kavetski et al. 2006): 
 
@@ -60,21 +60,19 @@ The table below details each parameter able to be controlled by the user, its ph
 
 ## Soil Moisture Fluxes
 
-The following soil fluxes/data can be used in the time-series modelling.
+The following soil state variable and fluxes can be used in the time-series modelling and each is listed within the [_HydroSight_ GUI](https://github.com/peterson-tim-j/HydroSight/wiki/Graphical-interface). If the parrallel soil model is used, then each of the following is also available for just the non-tree soil store (denoted by _nontree_ extension) and the tree soil store (denoted by _tree_ extension).  
 
- <html>
- <table border=1>
- <tr><td>Soil Model Flux/Data</td><td>Description</td></tr>
- <tr><td>Drainage</td><td>soil free drainage ranging (0 to k_sat) at the end of the day.</td></tr>
- <tr><td>Drainage bypass flow</td><td>Free drainage plus a parameter set fraction of runoff.</td></tr>
- <tr><td>Drainage normalised </td><td>Normalised free drainage (0 to 1) at the end of the day.</td></tr>
- <tr><td>Soil evaporation</td><td>Estimated soil ET at the end of the day.</td></tr>
- <tr><td>Infiltration</td><td>Daily total infiltration rate.</td></tr>
- <tr><td>Groundwater evaporative potential</td><td>Groundwater evaporative potential (PET - soil ET).</td></tr>
- <tr><td>Runoff</td><td>Total daily runoff.</td></tr>
- <tr><td>SMS</td><td>soil moisture storage at the end of each day.</td></tr>
- </table>
- </html>
+|Soil Model Flux<br/>Data|Description|
+|------------------------|-----------|
+|_drainage_|Soil free drainage ranging from 0 to k_sat at the end of the day.|
+|_drainage bypass flow_|Free drainage plus a parameter set fraction of runoff.|
+|_drainage normalised_|Normalised free drainage (0 to 1) at the end of the day.|
+|_evap soil_|Estimated soil ET at the end of the day.|
+|_infiltration_|Daily total infiltration.|
+|_evap gw potential_|Groundwater evaporative potential (PET - soil ET).|
+|_interflow_|Unsaturated interlow estimated as _f<sub>interflow</sub>_ * _drainage_. By default this flux is zero. |
+|_runoff_|Total daily runoff estimated as _precipitation_ - _infiltration_ + _interflow_.|
+|_SMS_|Soil moisture storage at the end of each day.|
 
 ## Simulating Land Cover Types
 The soil moisture model can also be used to simulate the impacts from different vegetation; for example, trees and pastures. This is achieved by simulating a soil store for up to two land types and then weighting required flux from each soil model by an input time series of the fraction of the second land type. 
