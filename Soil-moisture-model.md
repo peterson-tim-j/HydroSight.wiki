@@ -12,11 +12,11 @@ The soil moisture model can be used to simulate one soil moisture store or two p
 
 ![Soil moisture model diagram](https://user-images.githubusercontent.com/8623994/39169558-a69ed1c2-47db-11e8-88f1-cbed6e99604b.png)
 
-The non-land cover change type of soil moisture model is defined by the following ordinary differential equation (adapted from Kavetski et al. 2006): 
+The single store soil moisture model is defined by the following ordinary differential equation (adapted from Kavetski et al. 2006): 
 
  ![Soil model equation](https://user-images.githubusercontent.com/8623994/39079305-ea2dc1c4-455a-11e8-9cc2-bdff3003b228.png)
 
-The equation contains one state variable and requires the input of two daily meteorological time series. The table below details each of the equation variables.
+The equation contains one state variable and requires the input of two daily meteorological time series. For the two store model both stores are simulated using the above equation. The only difference between the non-tree and tree stores is that the soil moisture capacity of the two stores can differ because the soil moisture capacity of the tree store is defined by a separate parameters, _SMSC<sub>trees</sub>_. The table below details each of the equation variables.
 
 | Equation Variable | Description |
 |------------------|----------------------|
@@ -25,6 +25,15 @@ The equation contains one state variable and requires the input of two daily met
 |_P<sub>inf</sub>_|The precipitation available for infiltration [L/T]. That is, the minimum of the daily precipitation rate and the maximum infiltration rate, _k<sub>inf</sub>_. When _P_>_k<sub>inf</sub>_, [infiltration excess runoff](https://en.wikipedia.org/wiki/Surface_runoff) occurs.|
 |_P_|The daily precipitation rate [L/T]. This should be the precipitation at a location thought to be driving the aquifer recharge.|
 |_PET_|The daily areal potential evapotranspiration rate [L/T]. This should be the PET at a location thought to be influencing the recharge.|
+
+## Soil Moisture Input Timeseries
+The soil moisture models requires two input timeseries forcing data. If the soil model is used to [simulate landcover change](https://github.com/peterson-tim-j/HydroSight/wiki/Soil-moisture-model#simulating-land-cover-types), then a third input timeseries is required. All three inputs should extend from years prior to the first groundwater level observation to at least the most recent water level observation (see [Data Requirements](https://github.com/peterson-tim-j/HydroSight/wiki/Data-Requirements) for details). Below is a summary of the three data types.
+
+| Input Timeseries Name | Description | Required?|
+|------------------|----------------------|---|
+|_precip_| Daily precipitation, ideally in units of mm/day.|Yes|
+|_et_| Daily areal potential evapotranspiration, ideally in units of mm/day|Yes|
+|_TreeFraction_|A normalised valued (i.e. between zero and one) where zero denotes that the land type being simulated does not exists and one denotes that the land type being simulated is fully established. This input is only required if [simulate landcover change](https://github.com/peterson-tim-j/HydroSight/wiki/Soil-moisture-model#simulating-land-cover-types)|No|
 
 ## Soil Moisture Model Parameters
 The soil moisture equation requires six parameters but only the parameter _SMSC_ must be calibrated. The other parameters can be fixed (i.e. not calibrated) or calibrated. This allows considerable flexibility in the complexity of the soil model. For example, fixing α to 0 simulates all precipitation<_k<sub>inf</sub>_  as being infiltrated. Alternatively, fixing α to 1 simulates infiltration as a function of catchment wetness so that as the catchment wets up, infiltration declines. This flexibility allows the user to explore hypothesis for the vadose zone mechanisms driving the observed groundwater level dynamics.
