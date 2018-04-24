@@ -60,7 +60,7 @@ The table below details each parameter able to be controlled by the user, its ph
 
 ## Soil Moisture Fluxes
 
-The following soil state variable and fluxes can be used in the time-series modelling and each is listed within the [_HydroSight_ GUI](https://github.com/peterson-tim-j/HydroSight/wiki/Graphical-interface). If the parrallel soil model is used, then each of the following is also available for just the non-tree soil store (denoted by _nontree_ extension) and the tree soil store (denoted by _tree_ extension).  
+The following soil state variable and fluxes can be used in the time-series modelling and each is listed within the [_HydroSight_ GUI](https://github.com/peterson-tim-j/HydroSight/wiki/Graphical-interface). If the parallel soil model is used, then each of the following is also available for just the non-tree soil store (denoted by _nontree_ extension) and the tree soil store (denoted by _tree_ extension). For the former, the store or flux is multiplied by (1-_f<sub>interflow</sub>_) * _TreeFraction_. For the latter, the store or flux is multiplied by f<sub>interflow</sub>_ * _TreeFraction_ 
 
 |Soil Model Flux<br/>Data|Description|
 |------------------------|-----------|
@@ -75,7 +75,6 @@ The following soil state variable and fluxes can be used in the time-series mode
 |_SMS_|Soil moisture storage at the end of each day.|
 
 ## Simulating Land Cover Types
-The soil moisture model can also be used to simulate the impacts from different vegetation; for example, trees and pastures. This is achieved by simulating a soil store for up to two land types and then weighting required flux from each soil model by an input time series of the fraction of the second land type. 
+As outlined above, the parallel soil moisture model can be used to simulate the impacts from different vegetation; for example, trees and pastures. This is achieved by simulating a soil store for up to two land types and then weighting required flux from each soil model by an input time series of the fraction of the second land type. 
 
 A challenge with the input time series of land cover is, however, that while the fraction of, say, land data clearing over time may be known the fraction of the catchment area cleared that influences a bore hydrograph is unknown. To address this, the modelling also include a parameter _f<sub>tree area</sub>_ for the fraction of the second land cover (notationally trees) that is influencing the observed water level.
-   
