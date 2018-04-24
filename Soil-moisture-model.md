@@ -36,7 +36,7 @@ The soil moisture models requires two input timeseries forcing data. If the soil
 |_TreeFraction_|A normalised valued (i.e. between zero and one) where zero denotes that the land type being simulated does not exists and one denotes that the land type being simulated is fully established. This input is only required if [simulate landcover change](https://github.com/peterson-tim-j/HydroSight/wiki/Soil-moisture-model#simulating-land-cover-types)|No|
 
 ## Soil Moisture Model Parameters
-The soil moisture equation requires six parameters but only the parameter _SMSC_ must be calibrated. The other parameters can be fixed (i.e. not calibrated) or calibrated. This allows considerable flexibility in the complexity of the soil model. For example, fixing α to 0 simulates all precipitation<_k<sub>inf</sub>_  as being infiltrated. Alternatively, fixing α to 1 simulates infiltration as a function of catchment wetness so that as the catchment wets up, infiltration declines. This flexibility allows the user to explore hypothesis for the vadose zone mechanisms driving the observed groundwater level dynamics.
+The soil moisture equation requires six parameters but only the parameter _SMSC_ must be calibrated. The other parameters can be fixed (i.e. not calibrated) or calibrated. This allows considerable flexibility in the complexity of the soil model. For example, fixing α to 0 simulates all precipitation < _k<sub>inf</sub>_ as being infiltrated. Alternatively, fixing α to 1 simulates infiltration as a function of catchment wetness so that as the catchment wets up, infiltration declines. This flexibility allows the user to explore hypothesis for the vadose zone mechanisms driving the observed groundwater level dynamics.
 
 The soil moisture model also has parameters which do not appear in the above differential equation but do control the calculation of the fluxes from the model (denote by * in the table below). For example, the free-drainage may occur by soil matrix flow and preferential flow of runoff re-routed to recharge. 
 
@@ -48,12 +48,12 @@ The table below details each parameter able to be controlled by the user, its ph
 |------------------|-------------|----------------|-------------------|------|
 |_SMSC_|The maximum soil moisture capacity [L] | 10<=_SMSC_<=1000 <br/>(1<=_SMSC_<=3)|2| Yes|
 |_SMSC<sub>trees</sub>_|The maximum soil moisture capacity for the parallel soil model used to simulate trees [L] | 10<=_SMSC<sub>trees</sub>_<=2000 <br/>(1<=_SMSC_<= 3.3010)|2| No|
-|_f<sub>tree area</sub>_|The fraction of the parallel soil model used to simulate trees that contributes to the catchment total flux. This fraction can be conceptualised as the fraction of the catchment that has trees, with one minus the fraction can be conceptualised as the fraction not having trees. [L] | 0<=_f<sub>tree area</sub>_<=1|0.5| No|
+|_f<sub>tree area</sub>_<sup>*</sup>|The fraction of the parallel soil model used to simulate trees that contributes to the catchment total flux. This fraction can be conceptualised as the fraction of the catchment that has trees, with one minus the fraction can be conceptualised as the fraction not having trees. [L] | 0<=_f<sub>tree area</sub>_<=1|0.5| No|
 |_S<sub>initialfrac</sub>_|The initial soil moisture [-], expressed as a fraction of _SMSC_.|_S<sub>initialfrac</sub>_<=1|0.5|No|
 |_k<sub>inf</sub>_|The maximum daily infiltration rate [L/T].|10<_k<sub>inf</sub>_<=Inf|Inf| No|
 |_k<sub>sat</sub>_|The maximum vertical soil conductivity [L/T] (i.e as saturation) | 10<=_k<sub>sat</sub>_<=10,000 <br/>(1<=_k<sub>sat</sub>_<=4)|1| Yes|
-|f<sub>bypass</sub> | Fraction of runoff that goes to bypass drainage.|0<=f<sub>bypass</sub><=1|0|No|
-|f<sub>interflow</sub>| Fraction of free drainage going to interflow.|0<=f<sub>interflow</sub><=1|0|No|
+|f<sub>bypass</sub><sup>*</sup>| Fraction of runoff that goes to bypass drainage.|0<=f<sub>bypass</sub><=1|0|No|
+|f<sub>interflow</sub><sup>*</sup>| Fraction of free drainage going to interflow.|0<=f<sub>interflow</sub><=1|0|No|
 |α|Power term controlling the fraction of precipitation available for infiltration, which is conceptualised as the catchment wetness. A value of zero causes all precipitation to be available for infiltration. |0<=α<=Inf|0|No|
 |β|Power term controlling the drainage response of the soil to moisture. A large transformed value (eg 2) simulates drainage to have a threshold-like response where drainage only occurs when the soil is _wet_.|1<=β<=Inf <br/>0<=β<=Inf|0.5|Yes|
 |γ|Power term controlling the fraction of PET available for soil evapotranspiration. A transformed value of zero produces a linear relationship between PET and model soil ET.|0.01<=γ<=100<br/>-2<=γ<=2|0|No|
