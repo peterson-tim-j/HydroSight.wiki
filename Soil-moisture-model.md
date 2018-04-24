@@ -18,8 +18,9 @@ The soil moisture models requires two input timeseries forcing data. The the soi
 
  
 ## Soil Moisture Equation
+The soil moisture model can be used to simulate one soil moisture store or two parallel soil stores; which each represent different land cover types and can be used to simulate land cover change. Below is a diagram illustrating the one store model (left) and the two store model.
 
-The soil moisture model is defined by the following ordinary differential equation (adapted from Kavetski et al. 2006): 
+The non-land cover change type of soil moisture model is defined by the following ordinary differential equation (adapted from Kavetski et al. 2006): 
 
  ![Soil model equation](https://user-images.githubusercontent.com/8623994/39079305-ea2dc1c4-455a-11e8-9cc2-bdff3003b228.png)
 
@@ -45,6 +46,8 @@ The table below details each parameter able to be controlled by the user, its ph
 | Param.| Description | Range <br/>(Transformed)| Default<br/> Value | Default <br/>Calibrated?| 
 |------------------|-------------|----------------|-------------------|------|
 |_SMSC_|The maximum soil moisture capacity [L] | 10<=_SMSC_<=1000 <br/>(1<=_SMSC_<=3)|2| Yes|
+|_SMSC<sub>trees</sub>_|The maximum soil moisture capacity for the parallel soil model used to simulate trees [L] | 10<=_SMSC<sub>trees</sub>_<=2000 <br/>(1<=_SMSC_<= 3.3010)|2| No|
+|_f<sub>tree area</sub>_|The fraction of the parallel soil model used to simulate trees that contributes to the catchment total flux. This fraction can be conceptualised as the fraction of the catchment that has trees, with one minus the fraction can be conceptualised as the fraction not having trees. [L] | 0<=_f<sub>tree area</sub>_<=1|0.5| No|
 |_S<sub>initialfrac</sub>_|The initial soil moisture [-], expressed as a fraction of _SMSC_.|_S<sub>initialfrac</sub>_<=1|0.5|No|
 |_k<sub>inf</sub>_|The maximum daily infiltration rate [L/T].|10<_k<sub>inf</sub>_<=Inf|Inf| No|
 |_k<sub>sat</sub>_|The maximum vertical soil conductivity [L/T] (i.e as saturation) | 10<=_k<sub>sat</sub>_<=10,000 <br/>(1<=_k<sub>sat</sub>_<=4)|1| Yes|
