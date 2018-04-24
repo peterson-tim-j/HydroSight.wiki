@@ -1,6 +1,6 @@
 ## Overview
 
-This page details the [TFN](https://github.com/peterson-tim-j/HydroSight/wiki/Transfer-function-noise-(TFN)-model) forcing transformation function named _climateTransform_soilMoistureModels_. It is a generalised vertically lumped 1-D   soil moisture model. It is used to transform daily climate data for use in the transfer noise function groundwater time-series model. Below are the following sections:
+This page details the [TFN](https://github.com/peterson-tim-j/HydroSight/wiki/Transfer-function-noise-(TFN)-model) forcing transformation function named _climateTransform_soilMoistureModels_. It is a generalised vertically lumped 1-D   soil moisture model. It is used to transform daily climate data for use in the transfer noise function groundwater time-series model, and can be used to simulate land cover change. Below are the following sections explaining the model:
 
 * [Soil Moisture Equation](https://github.com/peterson-tim-j/HydroSight/wiki/Soil-moisture-model#soil-moisture-equation)
 * [Soil Moisture Model Parameters](https://github.com/peterson-tim-j/HydroSight/wiki/Soil-moisture-model#soil-moisture-model-parameters)
@@ -8,7 +8,7 @@ This page details the [TFN](https://github.com/peterson-tim-j/HydroSight/wiki/Tr
 * [Simulating Land Cover Types](https://github.com/peterson-tim-j/HydroSight/wiki/Soil-moisture-model#simulating-land-cover-types)
 
 ## Soil Moisture Input Timeseries
-The soil moisture models requires two input timeseries forcing data. The the soil model is used to [simulate landcover change](https://github.com/peterson-tim-j/HydroSight/wiki/Soil-moisture-model#simulating-land-cover-types), then a third input timeseries is required. All three inputs should extend from years prior to the first groundwater level observation to at least the most recent water level observation (see [Data Requirements](https://github.com/peterson-tim-j/HydroSight/wiki/Data-Requirements) for details). Below is a summary of the three data types.
+The soil moisture models requires two input timeseries forcing data. If the soil model is used to [simulate landcover change](https://github.com/peterson-tim-j/HydroSight/wiki/Soil-moisture-model#simulating-land-cover-types), then a third input timeseries is required. All three inputs should extend from years prior to the first groundwater level observation to at least the most recent water level observation (see [Data Requirements](https://github.com/peterson-tim-j/HydroSight/wiki/Data-Requirements) for details). Below is a summary of the three data types.
 
 | Input Timeseries Name | Description | Required?|
 |------------------|----------------------|---|
@@ -18,7 +18,9 @@ The soil moisture models requires two input timeseries forcing data. The the soi
 
  
 ## Soil Moisture Equation
-The soil moisture model can be used to simulate one soil moisture store or two parallel soil stores; which each represent different land cover types and can be used to simulate land cover change. Below is a diagram illustrating the one store model (left) and the two store model.
+The soil moisture model can be used to simulate one soil moisture store or two parallel soil stores; which each represent different land cover types and can be used to simulate land cover change. Below is a diagram illustrating the one store model (left) and the two parallel store model; at the bottom of which is an equation showing how a flux from the two parallel stores is aggregated to a single flux.
+
+![Soil moisture model diagram](https://user-images.githubusercontent.com/8623994/39169558-a69ed1c2-47db-11e8-88f1-cbed6e99604b.png)
 
 The non-land cover change type of soil moisture model is defined by the following ordinary differential equation (adapted from Kavetski et al. 2006): 
 
@@ -78,5 +80,5 @@ The following soil fluxes/data can be used in the time-series modelling.
 ## Simulating Land Cover Types
 The soil moisture model can also be used to simulate the impacts from different vegetation; for example, trees and pastures. This is achieved by simulating a soil store for up to two land types and then weighting required flux from each soil model by an input time series of the fraction of the second land type. 
 
-A challenge with the input time series of land cover is, however, that while the fraction of, say, land data clearing over time may be known the fraction of the catchment area cleared that influences a bore hydrograph is unknown. To address this, the modelling also include a parameter 'treeArea_frac' for the fraction of the second land cover (notationally trees) that is influencing the bore.
+A challenge with the input time series of land cover is, however, that while the fraction of, say, land data clearing over time may be known the fraction of the catchment area cleared that influences a bore hydrograph is unknown. To address this, the modelling also include a parameter _f<sub>tree area</sub>_ for the fraction of the second land cover (notationally trees) that is influencing the observed water level.
    
