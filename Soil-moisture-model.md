@@ -7,6 +7,16 @@ This page details the [TFN](https://github.com/peterson-tim-j/HydroSight/wiki/Tr
 * [Soil Moisture Fluxes](https://github.com/peterson-tim-j/HydroSight/wiki/Soil-moisture-model#soil-moisture-fluxes)
 * [Simulating Land Cover Types](https://github.com/peterson-tim-j/HydroSight/wiki/Soil-moisture-model#simulating-land-cover-types)
 
+## Soil Moisture Input Timeseries
+The soil moisture models requires two input timeseries forcing data. The the soil model is used to [simulate landcover change](https://github.com/peterson-tim-j/HydroSight/wiki/Soil-moisture-model#simulating-land-cover-types), then a third input timeseries is required. All three inputs should extend from years prior to the first groundwater level observation to at least the most recent water level observation (see [Data Requirements](https://github.com/peterson-tim-j/HydroSight/wiki/Data-Requirements) for details). Below is a summary of the three data types.
+
+| Input Timeseries Name | Description | Required?|
+|------------------|----------------------|---|
+|_precip_| Daily precipitation, ideally in units of mm/day.|Yes|
+|_et_| Daily areal potential evapotranspiration, ideally in units of mm/day|Yes|
+|_TreeFraction_|A normalised valued (i.e. between zero and one) where zero denotes that the land type being simulated does not exists and one denotes that the land type being simulated is fully established. This input is only required if [simulate landcover change](https://github.com/peterson-tim-j/HydroSight/wiki/Soil-moisture-model#simulating-land-cover-types)|No|
+
+ 
 ## Soil Moisture Equation
 
 The soil moisture model is defined by the following ordinary differential equation (adapted from Kavetski et al. 2006): 
@@ -62,6 +72,8 @@ The following soil fluxes/data can be used in the time-series modelling.
  </table>
  </html>
 
-### Simulating Land Cover Types
-The soil moisture model can also be used to simulate the impacts from different vegetation; for example, trees and pastures. This is achieved by simulating a soil store for upto two land types and then weighting required flux from each soil model by an input time series of the fraction of the second land type. A challange with the input time series of land cover is, however, that while the fraction of, say, land data clearing over time may be known the fraction of the catchment area cleared that influences a bore hydrograph is unknown. To address this, the modelling also include a parameter 'treeArea_frac' for the fraction of the second land cover (notially trees) that is influencing the bore.
+## Simulating Land Cover Types
+The soil moisture model can also be used to simulate the impacts from different vegetation; for example, trees and pastures. This is achieved by simulating a soil store for up to two land types and then weighting required flux from each soil model by an input time series of the fraction of the second land type. 
+
+A challenge with the input time series of land cover is, however, that while the fraction of, say, land data clearing over time may be known the fraction of the catchment area cleared that influences a bore hydrograph is unknown. To address this, the modelling also include a parameter 'treeArea_frac' for the fraction of the second land cover (notationally trees) that is influencing the bore.
    
