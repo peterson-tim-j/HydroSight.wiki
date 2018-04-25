@@ -26,3 +26,23 @@ The equations contains two state variable and requires the input of two daily me
 | Equation Variable | Description |
 |------------------|----------------------|
 |_S<sub>deep</sub>_|The deep layer soil moisture at time _t_ [L]. The units are those of the input precipitation. In solving the differential equation, the initial value equals _SMSC<sub>deep</sub>_ * _S<sub>deep,initialfrac</sub>_. The solver also applies the constraint 0<=_S<sub>deep</sub>_<=_SMSC<sub>deep</sub>_, which when _S<sub>deep</sub>_=_SMSC<sub>deep</sub>_, precipitation produces [saturated excess runoff](https://en.wikipedia.org/wiki/Surface_runoff).|
+
+## Soil Moisture Model Parameters
+The soil moisture equation requires at least the soil moisture capacity parameters, _SMSC_ and _SMSC<sub>deep</sub>_, to be calibrated. Like the parameters for the one store model [_climateTransform_soilModels_](https://github.com/peterson-tim-j/HydroSight/wiki/Soil-moisture-model#soil-moisture-model-parameters), the other parameters can be either calibrated or fixed.
+
+The table below details each parameter able to be controlled by the user, its physical range, the physical range when transformed to a scale amenable to efficient calibration (note, the transform was log10 and the transform range is only shown below for only those parameters that were transformed), transformed initial value and if it calibrated by default within the [_HydroSight_ GUI](https://github.com/peterson-tim-j/HydroSight/wiki/Graphical-interface).
+
+| Param.| Description | Range <br/>(Transformed)| Default<br/> Value | Default <br/>Calibrated?| 
+|------------------|-------------|----------------|-------------------|------|
+|_SMSC_|The maximum soil moisture capacity [L] | 10<=_SMSC_<=1000 <br/>(1<=_SMSC_<=3)|2| Yes|
+|_SMSC<sub>trees</sub>_|The maximum soil moisture capacity for the parallel soil model used to simulate trees [L] | 10<=_SMSC<sub>trees</sub>_<=2000 <br/>(1<=_SMSC_<= 3.3010)|2| No|
+|_f<sub>tree area</sub>_<sup>*</sup>|The fraction of the parallel soil model used to simulate trees that contributes to the catchment total flux. This fraction can be conceptualised as the fraction of the catchment that has trees, with one minus the fraction can be conceptualised as the fraction not having trees. [L] | 0<=_f<sub>tree area</sub>_<=1|0.5| No|
+|_S<sub>initialfrac</sub>_|The initial soil moisture [-], expressed as a fraction of _SMSC_.|_S<sub>initialfrac</sub>_<=1|0.5|No|
+|_k<sub>inf</sub>_|The maximum daily infiltration rate [L/T].|10<_k<sub>inf</sub>_<=Inf|Inf| No|
+|_k<sub>sat</sub>_|The maximum vertical soil conductivity [L/T] (i.e as saturation) | 10<=_k<sub>sat</sub>_<=10,000 <br/>(1<=_k<sub>sat</sub>_<=4)|1| Yes|
+|f<sub>bypass</sub><sup>*</sup>| Fraction of runoff that goes to bypass drainage.|0<=f<sub>bypass</sub><=1|0|No|
+|f<sub>interflow</sub><sup>*</sup>| Fraction of free drainage going to interflow.|0<=f<sub>interflow</sub><=1|0|No|
+|α|Power term controlling the fraction of precipitation available for infiltration, which is conceptualised as the catchment wetness. A value of zero causes all precipitation to be available for infiltration. |0<=α<=Inf|0|No|
+|β|Power term controlling the drainage response of the soil to moisture. A large transformed value (eg 2) simulates drainage to have a threshold-like response where drainage only occurs when the soil is _wet_.|1<=β<=Inf <br/>0<=β<=Inf|0.5|Yes|
+|γ|Power term controlling the fraction of PET available for soil evapotranspiration. A transformed value of zero produces a linear relationship between PET and model soil ET.|0.01<=γ<=100<br/>-2<=γ<=2|0|No|
+
