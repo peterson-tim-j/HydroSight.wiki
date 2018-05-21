@@ -46,3 +46,21 @@ The table below details each parameter able to be controlled by the user, its ph
 |β|Power term controlling the drainage response of the soil to moisture. A large transformed value (eg 2) simulates drainage to have a threshold-like response where drainage only occurs when the soil is _wet_.|1<=β<=Inf <br/>0<=β<=Inf|0.5|Yes|
 |γ|Power term controlling the fraction of PET available for soil evapotranspiration. A transformed value of zero produces a linear relationship between PET and model soil ET.|0.01<=γ<=100<br/>-2<=γ<=2|0|No|
 
+## Soil Moisture Fluxes
+
+The table below details the soil state variable and fluxes that are addition to that of the one store model [_climateTransform_soilModels_](https://github.com/peterson-tim-j/HydroSight/wiki/Soil-moisture-model#soil-moisture-equation).
+
+Each variable and fluxes can be used in the time-series modelling and each is listed within the [_HydroSight_ GUI](https://github.com/peterson-tim-j/HydroSight/wiki/Graphical-interface). If the parallel soil model is used, then each of the following is also available for just the non-tree soil store (denoted by _nontree_ extension) and the tree soil store (denoted by _tree_ extension). Like the one store model [_climateTransform_soilModels_](https://github.com/peterson-tim-j/HydroSight/wiki/Soil-moisture-model#soil-moisture-equation), For the former the store or flux is multiplied by (1-_f<sub>interflow</sub>_) * _TreeFraction_. For the latter, the store or flux is multiplied by f<sub>interflow</sub>_ * _TreeFraction_ 
+
+|Soil Model Flux<br/>Data|Description|
+|------------------------|-----------|
+|_drainage_deep_|Deep layer soil free drainage ranging from 0 to k_sat_deep at the end of the day.|
+|_drainage_bypassFlow_deep_|Deep layer soil free drainage plus a parameter set fraction of runoff.|
+|_drainage_normalised_deep_|Normalised deep layer soil free drainage (0 to 1) at the end of the day.|
+|_evap_soil_deep_|Deep layer soil ET at the end of the day.|
+|_evap_soil_total_|Sum of the top layer and deep deep layer soil ET at the end of the day.|
+|_infiltration_|Daily total infiltration.|
+|_evap gw potential_|Groundwater evaporative potential (PET - soil total ET).|
+|_SMS_deep_|Deep layer soil moisture storage at the end of each day.|
+
+
