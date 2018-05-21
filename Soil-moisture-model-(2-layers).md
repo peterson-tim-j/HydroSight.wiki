@@ -37,8 +37,8 @@ The table below details each parameter additional to the one store model [_clima
 | Param.| Description | Range <br/>(Transformed)| Default<br/> Value | Default <br/>Calibrated?| 
 |------------------|-------------|----------------|-------------------|------|
 |_SMSC<sub>deep</sub>_|The deep layer maximum soil moisture capacity [L] | 10<=_SMSC<sub>deep</sub>_<=1000 <br/>(1<=_SMSC<sub>deep</sub>_<=3)|2| Yes|
-|_SMSC<sub>trees, deep</sub>_|The deep layer maximum soil moisture capacity for the parallel soil model used to simulate trees [L] | 10<=_SMSC<sub>trees, deep</sub>_<=2000 <br/>(1<=_SMSC<sub>trees, deep</sub>_<= 3.3010)|2| No|
-|_S<sub>initialfrac, deep</sub>_|The depe layer initial soil moisture [-], expressed as a fraction of _SMSC_.|_S<sub>initialfrac, deep</sub>_<=1|0.5|No|
+|_SMSC<sub>trees,deep</sub>_|The deep layer maximum soil moisture capacity for the parallel soil model used to simulate trees [L] | 10<=_SMSC<sub>trees, deep</sub>_<=2000 <br/>(1<=_SMSC<sub>trees, deep</sub>_<= 3.3010)|2| No|
+|_S<sub>initialfrac,deep</sub>_|The deep layer initial soil moisture [-], expressed as a fraction of _SMSC_.|_S<sub>initialfrac,deep</sub>_<=1|0.5|No|
 |_k<sub>sat, deep</sub>_|The deep layer maximum vertical soil conductivity [L/T] (i.e as saturation) | 10<=_k<sub>sat, deep</sub>_<=10,000 <br/>(1<=_k<sub>sat, deep</sub>_<=4)|1| Yes|
 |_β<sub>deep</sub>_|Power term controlling the drainage response of the deep layer soil moisture. A large transformed value (eg 2) simulates drainage to have a threshold-like response where drainage only occurs when the soil is _wet_.|1<=β<sub>deep</sub><=Inf <br/>0<=β<sub>deep</sub><=Inf|0.5|Yes|
 
