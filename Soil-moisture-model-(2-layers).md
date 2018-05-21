@@ -28,7 +28,9 @@ The equations contains two state variable and requires the input of two daily me
 |_S<sub>deep</sub>_|The deep layer soil moisture at time _t_ [L]. The units are those of the input precipitation. In solving the differential equation, the initial value equals _SMSC<sub>deep</sub>_ * _S<sub>deep,initialfrac</sub>_. The solver also applies the constraint 0<=_S<sub>deep</sub>_<=_SMSC<sub>deep</sub>_, which when _S<sub>deep</sub>_=_SMSC<sub>deep</sub>_, precipitation produces [saturated excess runoff](https://en.wikipedia.org/wiki/Surface_runoff).|
 
 ## Soil Moisture Model Parameters
-The soil moisture equation requires at least the soil moisture capacity parameters, _SMSC_ and _SMSC<sub>deep</sub>_, to be calibrated. Like the parameters for the one store model [_climateTransform_soilModels_](https://github.com/peterson-tim-j/HydroSight/wiki/Soil-moisture-model#soil-moisture-model-parameters), the other parameters can be either calibrated or fixed.
+The soil moisture equation requires at least the soil moisture capacity parameters, _SMSC_ and _SMSC<sub>deep</sub>_, to be calibrated. Like the parameters for the one store model [_climateTransform_soilModels_](https://github.com/peterson-tim-j/HydroSight/wiki/Soil-moisture-model#soil-moisture-model-parameters), the other parameters can be either calibrated or fixed. 
+
+**Note**, the following deep layer parameters can be set to be identical to the corresponding shallow layer parameter value: _beta<sub>deep</sub>_, _k<sub>sat,deep</sub>_, S_<sub>initialfrac,deep</sub>_, _SMSC<sub>deep</sub>_, _SMSC<sub>initialfrac,deep</sub>_. To set these parameters to be identical to the shallow layer, input an initial value of `NaN` and to `Fixed`.
 
 The table below details each parameter able to be controlled by the user, its physical range, the physical range when transformed to a scale amenable to efficient calibration (note, the transform was log10 and the transform range is only shown below for only those parameters that were transformed), transformed initial value and if it calibrated by default within the [_HydroSight_ GUI](https://github.com/peterson-tim-j/HydroSight/wiki/Graphical-interface).
 
