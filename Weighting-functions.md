@@ -7,10 +7,11 @@ the _Pearsons_ weights and applies it to a different forcing time-series. The ad
 ## Weighting Functions
 
 The following weighting functions for each forcing data time series:
+
 |Function Name| Purpose | No. Parameters| Options | Comments |Reference|
 |-------------|---------|---------------|---------|----------|---------|
-|_responseFunction_Bruggeman_|Streamflow influence on head|X|This function is still to be tested and must be used with caution.|von Asmuth et al. (2008)|
-|_responseFunction_FerrisKnowles_ |Drawdown from pumping with an instantaneous version for the Theis drawdown equation (Shapoori et al. 2015a, 2015b).
+|_responseFunction_Bruggeman_|Streamflow influence on head|X|(none)|This function is still to be tested and must be used with caution.|von Asmuth et al. (2008)|
+|_responseFunction_FerrisKnowles_ |Drawdown from pumping with an instantaneous version for the Theis drawdown equation|2|Recharge and non-flow boundary conditions can be set.|Transmissivity and storativity as estimated from the calibrated parameters| (Shapoori et al. 2015a, 2015b)|.
 
  * _responseFunction_FerrisKnowlesJacobs_ : as for _responseFunction_FerrisKnowles_ but  with Jacob's correction added to approximate an unconfined aquifer (Shapoori et al. 2015b).
  * _responseFunction_Hantush_ : used for simulating drawdown from pumping assuming a leaky aquifer response (Shapoori et al. 2015a).
