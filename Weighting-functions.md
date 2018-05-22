@@ -10,10 +10,9 @@ The following weighting functions for each forcing data time series:
 
 |Function Name| Purpose | No. Parameters| Options | Comments |Reference|
 |-------------|---------|---------------|---------|----------|---------|
-|_responseFunction_Bruggeman_|Streamflow influence on head|X|(none)|This function is still to be tested and must be used with caution.|von Asmuth et al. (2008)|
-|_responseFunction_FerrisKnowles_ |Drawdown from pumping with an instantaneous version for the Theis drawdown equation|2|Recharge and non-flow boundary conditions can be set.|Transmissivity and storativity as estimated from the calibrated parameters| (Shapoori et al. 2015a, 2015b)|.
-
- * _responseFunction_FerrisKnowlesJacobs_ : as for _responseFunction_FerrisKnowles_ but  with Jacob's correction added to approximate an unconfined aquifer (Shapoori et al. 2015b).
+|_Bruggeman_|Streamflow influence on head|X|(none)|This function is still to be tested and must be used with caution.|von Asmuth et al. (2008)|
+|_FerrisKnowles_ |Pumping drawdown for a confined aquifer.|2|Recharge and non-flow boundary conditions can be set.|The equation is an instantaneous version for the Theis drawdown equation.|Transmissivity and storativity as estimated from the calibrated parameters| (Shapoori et al. 2015a, 2015b)|
+|_FerrisKnowlesJacobs_|Pumping drawdown for a unconfined aquifer.|3|As for _FerrisKnowles_.| An unconfined aquifer is simulated using the Jacob's correction. To be effective drawdown should be a moderate fraction of the saturated thickness.|(Shapoori et al. 2015b)|
  * _responseFunction_Hantush_ : used for simulating drawdown from pumping assuming a leaky aquifer response (Shapoori et al. 2015a).
  * _responseFunction_Pearsons_ : used for simulating climatic influences that increase the head, for example recharge  (Peterson and Western 2014).
  * _responseFunction_PearsonsNegative_ : as for _responseFunction_Pearsons_ but with a  sign change to simulate climatic influences that lower the head, for example ET (Peterson and Western 2014).
