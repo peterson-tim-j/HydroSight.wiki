@@ -22,7 +22,7 @@ _HydroSight_ is licensed under the open-source license GPL3.0 (or later). See th
 
 The following components of _HydroSight_ were developed by others and each component has its own license. These components and their licence are within the source code folder: algorithms > calibration.
 
-* _CMA-ES_ calibration algorithm. See [https://github.com/peterson-tim-j/HydroSight/tree/master/algorithms/calibration/CMA_ES].
+* _CMA-ES_ calibration algorithm. See ()[https://github.com/peterson-tim-j/HydroSight/tree/master/algorithms/calibration/CMA_ES].
 * _DREAM_ calibration algorithm. See [https://github.com/peterson-tim-j/HydroSight/tree/master/algorithms/calibration/DREAM]
 * GUI Layout Toolbox 2.1 for constructing the panels of the GUI. See [https://github.com/peterson-tim-j/HydroSight/tree/master/GUI/GUI%20Layout%20Toolbox%202.1.mltbx%20FILES]
 * _ipdm.m_ for calculating the inter-point distance used in HydroSight temporal kriging. See [https://github.com/peterson-tim-j/HydroSight/tree/master/algorithms/calibration/Utilities/InterPointDistanceMatrix]
