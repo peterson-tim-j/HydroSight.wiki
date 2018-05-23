@@ -10,8 +10,6 @@
   * [Model calibration](https://github.com/peterson-tim-j/HydroSight/wiki/Model-Calibration)
   * [Model simulation](https://github.com/peterson-tim-j/HydroSight/wiki/Model-simulation)
 
-**[Programmatic interface](https://github.com/peterson-tim-j/HydroSight/wiki/Programmatic-interface)**
-
 **[Data requirements](https://github.com/peterson-tim-j/HydroSight/wiki/Data-Requirements)**
 
 **[Time-series outlier detection](https://github.com/peterson-tim-j/HydroSight/wiki/Hydrograph-error-and-outlier-detection)**
