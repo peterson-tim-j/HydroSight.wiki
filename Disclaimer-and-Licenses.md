@@ -1,6 +1,7 @@
 ## Overview
 
-This page details the following
+This page details the following: 
+
 * [Disclaimer](https://github.com/peterson-tim-j/HydroSight/wiki/Disclaimer-and-Licenses#disclaimer)
 * [License](https://github.com/peterson-tim-j/HydroSight/wiki/Disclaimer-and-Licenses#license)
 * [Externally Licensed Components](https://github.com/peterson-tim-j/HydroSight/wiki/Disclaimer-and-Licenses#externally-licensed-components)
