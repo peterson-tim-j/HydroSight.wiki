@@ -37,3 +37,4 @@
   * [Collaborations]()
   * [Talk to us]()
   * [Acknowledgements](https://github.com/peterson-tim-j/HydroSight/wiki/Acknowledgements)
+  * [Disclaimer & Licenses](https://github.com/peterson-tim-j/HydroSight/wiki/Disclaimer-and-Licenses)
