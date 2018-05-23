@@ -30,7 +30,7 @@
 **[Concepts]()**
   * [What is calibration?](https://github.com/peterson-tim-j/HydroSight/wiki/What-is-Calibration%3F)
 
-**[Support]()**
+**[Support](https://github.com/peterson-tim-j/HydroSight/wiki/Support)**
   * [FAQ]()
   * [Publications](https://github.com/peterson-tim-j/HydroSight/wiki/Publications)
   * [About the developers](https://github.com/peterson-tim-j/HydroSight/wiki/About-the-developers)
