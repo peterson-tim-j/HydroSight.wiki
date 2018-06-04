@@ -1,7 +1,19 @@
 ## Overview
 
-This page outlines the forcing transformation function _pumpingRate_SAestimation_. The function is used to (1) downscale infrequently metered pumping volumes to a user specified time-step and (2) to estimate the pumped volume over periods that are not metered. The downscaling  and estimation is undertaken without any assumptions of groundwater user behaviour. More details will be provided soon, but in the meantime below is a summary of the algorithm:
+The forcing transformation function _pumpingRate_SAestimation_ allows the downscaling of infrequent (>daily) groundwater pumping data to daily, weekly or monthly rates. This extension to _HydroSight_ was funded by the [Department of Environment, Land, Water and Planning](https://delwp.vic.gov.au/).
 
+The downscaling is required when pumping is metered, say, only annually and when there are unmetered periods. The downscaling is undertaken by simulating the pump as being either on or off for each user-set downscaling time step. When the period is metered then the number of days pumping is used to estimate the mean daily pumping rate. The median of all metered periods is then applied to non-metered periods. This approach requires no assumption of the behaviour of groundwater users or their response to climatic conditions.
+
+Importantly, the number of combinations of pump state over, say, a decade to assess against the observed head far exceeds the largest number possible on a 64 bit machine. The implications are that the calibration cannot assess all combinations and that if an identical model is re-calibrated an alternate optima may be identified, which may have a slightly different groundwater usage time series and model parameters. To manage this challenge the approach is analogous to simulated annealing (SA); note SA comes from annealing in metallurgy, a technique involving heating and controlled cooling of a material to increase the size of its crystals and reduce their defects. The approach does however increase the calibration time by approximately one order of magnitude. Trials are being undertaken to identify adequate calibration setting and preliminary results indicate approximately 8 SP-UCI complexes give reasonable results.
+
+## Input data
+
+The different metering scenarios are defined from the [TFN input forcing data file](https://github.com/peterson-tim-j/HydroSight/wiki/Data-Requirements#forcing-data). Any pumping period that was infrequently metered is defined by -999 values in the forcing data file followed by the total extraction volume over the preceding period of -999s. A period with no metering is defined by a period of -999 values ending with a zero pumping rate.
+
+Also, it is important that there are >=1 period is metered so that the calibration can constrain the draw-down parameters (eg T and S). 
+
+## Algorithm procedure
+More details will be provided soon, but in the meantime below is a summary of the algorithm:
 1. Initialise the pump to always being on.
 2. Set the down scaling time step to annual. Over each timestep the daily usage is assumed constant.
 3. Calculate the average daily pumping volume for each metered period using metered usage and the number of days within the time step that the pump is on.
