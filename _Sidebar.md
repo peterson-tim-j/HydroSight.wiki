@@ -21,6 +21,7 @@
     * [Forcing transform functions](https://github.com/peterson-tim-j/HydroSight/wiki/Forcing-transformation-functions)
       * [Soil moisture](https://github.com/peterson-tim-j/HydroSight/wiki/Soil-moisture-model)
       * [Soil moisture (2 layer)](https://github.com/peterson-tim-j/HydroSight/wiki/Soil-moisture-model-(2-layers))
+      * [Pumping rate downscaling](https://github.com/peterson-tim-j/HydroSight/wiki/Pumping-rate-estimation)
   * [Exponential smoothing model](https://github.com/peterson-tim-j/HydroSight/wiki/Exponential-smoothing-model)
 
 **[Tutorials](https://github.com/peterson-tim-j/HydroSight/wiki/Tutorials)**
