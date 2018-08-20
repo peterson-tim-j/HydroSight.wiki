@@ -20,12 +20,12 @@ _HydroSight_ can be used in two ways:
 
 This wiki focuses on the various modelling approaches and the GUI. It does not focus on the programmatic use, but which is documented within the header to most classes, methods and functions.
 
-## Quick Navigation
+# ## Quick Navigation
 
-| About _HydroSight_ | Setup Guide | Technical Details | Example Projects |Support & Collaboration |
-|-------------------|----------------|------------|------------|--------------------------|
-|![](https://user-images.githubusercontent.com/8623994/38226698-4cb93010-373e-11e8-802d-463380c26913.png) |![](https://user-images.githubusercontent.com/8623994/38227008-76399730-373f-11e8-808b-7e3ece798375.png)|![](https://user-images.githubusercontent.com/8623994/38226867-f77234a2-373e-11e8-8def-170ba481bd0a.png)|![](https://user-images.githubusercontent.com/8623994/38227513-e48b5bd6-3741-11e8-8372-10922063977a.png)|![](https://user-images.githubusercontent.com/8623994/38227116-04eaa4ec-3740-11e8-8b6d-1f07c306c520.png)|
-|Why we built it| A step-by-step to installing it | Technical details of the various model types and their components | Example applications for some inspiration | About the open-source project, the user community and how to contribute|
+#| About _HydroSight_ | Setup Guide | Technical Details | Example Projects |Support & Collaboration |
+#|-------------------|----------------|------------|------------|--------------------------|
+#|![](https://user-images.githubusercontent.com/8623994/38226698-4cb93010-373e-11e8-802d-463380c26913.png) #|![](https://user-images.githubusercontent.com/8623994/38227008-76399730-373f-11e8-808b-7e3ece798375.png)|![](https://user-images.githubusercontent.com/8623994/38226867-f77234a2-373e-11e8-8def-170ba481bd0a.png)|![](https://user-images.githubusercontent.com/8623994/38227513-e48b5bd6-3741-11e8-8372-10922063977a.png)|![](https://user-images.githubusercontent.com/8623994/38227116-04eaa4ec-3740-11e8-8b6d-1f07c306c520.png)|
+#|Why we built it| A step-by-step to installing it | Technical details of the various model types and their #components | Example applications for some inspiration | About the open-source project, the user community and how #to contribute|
 
 
 
