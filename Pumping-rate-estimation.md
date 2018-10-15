@@ -13,5 +13,5 @@ The different metering scenarios are defined from the [TFN input forcing data fi
 Also, it is important that there are >=1 period is metered so that the calibration can constrain the draw-down parameters (eg T and S). 
 
 ## Algorithm procedure
-The diagram below summarises the calibration algorithm for downscaling the pumping.
+The diagram below summarises the calibration algorithm for the downscaling and estimation of infrequently metered pumping. Importantly, the approach is only to be used with the SP-UCI calibration scheme. The algorithm has not been incorporated into the other calibration schemes.
 ![Calibration downscaling algorithm](https://user-images.githubusercontent.com/8623994/46926761-d8b48a00-d07d-11e8-9585-fbbd2aaffb21.png)
