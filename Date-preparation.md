@@ -43,7 +43,7 @@ The following inputs are available for this tab. The *bold* inputs are required.
 * _Threshold for Max. Daily abs(Head) Change_: the maximum absolute water level change per day that is deemed acceptable. Default is 10 m/day.
 * _Threshold Duration for Constant Head (days)_: the minimum duration of constant water level that is deemed acceptable. Default is 120 days.
 * _Auto-Outlier Num. St. dev_: the number of standard deviations of the noise (estimated from the modelling) for estimation of outliers. The default is 3. 
-
+* _Auto-Outlier forward & backward analysis_: if ticked, an observation point is only identified as an outlier if both a forward in time and backward in time analysis identifies the point as an outlier. This feature was added to reduce the chance of false-positive outliers. It is available only from version 1.3.1 onward.
 ## Outputs
 
 The following outputs are presented within the table:
