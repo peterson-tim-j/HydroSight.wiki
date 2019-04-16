@@ -4,7 +4,7 @@ Below is a summary of the input data files. All must be input as .csv text files
 Note, different types of analysis may require a subset of these files. For example, the [Data Preparation](https://github.com/peterson-tim-j/HydroSight/wiki/Date-preparation) requires only the head data while construction of time-series [Model Construction](https://github.com/peterson-tim-j/HydroSight/wiki/Model-construction) requires all three input files.  
 
 ### Observed Head
-The observed groundwater head data file must be formatted with columns _bore ID_, _year_, _month_, _day_, _head_. The _hours_ and _minute_ columns are optional. The _Head_ must be input as an elevation (not depth) and can be in any units (eg metres or feet). Importantly, relevant model parameters will have the same units as the inputs. For example, if the head is in units of metres, then transmissivity will be in units  m^2/day. Below is a snippet of a correct input file.
+The observed groundwater head data file must be formatted with columns _bore ID_, _year_, _month_, _day_, _head_. The _hours_ and _minute_ columns are optional. The _Head_ must be input as an elevation (not depth) and **must** be the last column within the file. The head values can be in any units (eg metres or feet). Importantly, relevant model parameters will have the same units as the inputs. For example, if the head is in units of metres, then transmissivity will be in units  m^2/day. Below is a snippet of a correct input file.
 
 | BoreID | Year | Month | Day | Hour | Head |
 |---:|---:|---:|---:|---:|---:|
