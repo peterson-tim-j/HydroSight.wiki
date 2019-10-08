@@ -1,4 +1,4 @@
-HydroSight has been developed by [Dr Tim Peterson (Monash University)](https://research.monash.edu/en/persons/tim-peterson) with contributions from:
+_HydroSight_ was developed, and is maintained, by [Dr Tim Peterson (Monash University)](https://research.monash.edu/en/persons/tim-peterson) with contributions from:
 * Prof. Andrew Western (Uni. Melb)
 * Dr. Eleanor Gee (NIWA, https://www.niwa.co.nz/)
 * Dr.Vahid Shapoori (AGE consulting, https://ageconsultants.com.au/)
