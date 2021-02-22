@@ -1,5 +1,5 @@
 The following journal papers have been published explaining aspects of _HydroSight_:
-* Peterson, T. J. and Fulton, S. (in-press), Joint estimation of gross recharge, groundwater usage and hydraulic properties within HydroSight. Groundwater. Accepted Author Manuscript. DOI: https://doi.org/10.1111/gwat.12946
+* Peterson, T. J. and Fulton, S. (2019), Joint estimation of gross recharge, groundwater usage and hydraulic properties within HydroSight. Groundwater. Accepted Author Manuscript. DOI: https://doi.org/10.1111/gwat.12946
 * Peterson, T. J. and Western A. W. (2014). Nonlinear time-series modeling of unconfined groundwater head. _Water Resources Research_, 50, 8330-8355, DOI: http://dx.doi.org/10.1002/2013WR014800 10.1002/2013WR014800. [PDF Copy](https://github.com/peterson-tim-j/HydroSight/blob/master/documentation/html/papers/Peterson_Western_2014.pdf)
 * Peterson, T. J., & Western, A. W. (2018). Statistical interpolation of groundwater hydrographs. _Water Resources Research_, 54, 4663–4680. DOI: https://doi.org/10.1029/2017WR021838
 * Peterson, T.J., Western, A.W. & Cheng, X. (2018). The good, the bad and the outliers: automated detection of errors and outliers from groundwater hydrographs. _Hydrogeol J_, 26: 371. DOI: https://doi.org/10.1007/s10040-017-1660-7
