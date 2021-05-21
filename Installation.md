@@ -1,6 +1,6 @@
 # Overview
 
-_HydroSight_ can be ran using either the stand-alone Windows executable file or directly within Matlab using the source code. Importantly, running the source code will allow you to access the latest version of _HydroSight_, rather than waiting for the compilation of an executable file at each major version release.
+_HydroSight_ can be run using either the stand-alone Windows executable file or directly within Matlab using the source code. Importantly, running the source code will allow you to access the latest version of _HydroSight_, rather than waiting for the compilation of an executable file at each major version release.
 
 ## Source Code
 To run _HydroSight_ from within Matlab, follow the steps in the following video.
@@ -9,3 +9,6 @@ To run _HydroSight_ from within Matlab, follow the steps in the following video.
 
 # Windows executable 
 
+To run _HydroSight_ using the compiled executable function, download the latest compiled release from [https://github.com/peterson-tim-j/HydroSight/releases](https://github.com/peterson-tim-j/HydroSight/releases).
+
+Once downloaded, install the .exe file as normal within Window.
