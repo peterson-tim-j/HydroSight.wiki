@@ -1,7 +1,7 @@
 # HydroSight Wiki
-<!---
+
 **[Installation](https://github.com/peterson-tim-j/HydroSight/wiki/Installation)**
---->
+
 **[Graphical interface](https://github.com/peterson-tim-j/HydroSight/wiki/Graphical-interface)**
 
   * [Project description](https://github.com/peterson-tim-j/HydroSight/wiki/Project-description)
