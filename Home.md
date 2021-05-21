@@ -22,6 +22,10 @@ _HydroSight_ can be used in two ways:
 
 This wiki focuses on the various modelling approaches and the GUI. It does not focus on the programmatic use, but which is documented within the header to most classes, methods and functions.
 
+## How can I install _HydroSight_
+
+_HydroSight_ can be run as a stand alone Windows executable program or from within Matlab. For installation details see [https://github.com/peterson-tim-j/HydroSight/wiki/Installation](https://github.com/peterson-tim-j/HydroSight/wiki/Installation)
+
 ## Quick Navigation
 
 | [Home](https://github.com/peterson-tim-j/HydroSight/wiki) | [Graphical Interface](https://github.com/peterson-tim-j/HydroSight/wiki/Graphical-interface) | [Model Details](https://github.com/peterson-tim-j/HydroSight/wiki/Time-series-models) | [Tutorials](https://github.com/peterson-tim-j/HydroSight/wiki/Tutorials) |[Support & Collaboration](https://github.com/peterson-tim-j/HydroSight/wiki/Support) |
