@@ -17,7 +17,11 @@ The observed groundwater head data file must be formatted with columns _bore ID_
 |bore_86656|1988|7|13|23|1.3|
 
 ### Forcing Data
-The forcing data file must be formatted with columns _year_, _month_, _day_ and the columns for each forcing time series. Importantly, the first row must contain the column names (without spaces in names), the data must have a daily time-step and have no gaps and should extend prior to the first head observation by ~5 years. If groundwater pumping is to be accounted for, then a value >0 represents an extraction from the aquifer. Below is a snippet of a correct input file.
+The forcing data file must be formatted with columns _year_, _month_, _day_ and the columns for each forcing time series. Importantly, the first row must contain the column names (without spaces in names), the data must have a daily time-step and have no gaps and should extend prior to the first head observation by ~5 years. 
+
+If groundwater pumping is to be accounted for, then a value >0 represents an extraction from the aquifer. If the pumping observation record is, however, incomplete (i.e. pumping started before metering) or infrequent (i.e. annual or seasonal metering), then the pumping downscaling transformation function should be used and the input forcing data prepared [as shown here](https://github.com/peterson-tim-j/HydroSight/wiki/Pumping-rate-estimation#input-data).
+
+Below is a snippet of a correct input file.
 
 |Year|Month|Day|Precip|PET|Pump_22|
 |---:|---:|---:|---:|---:|---:|
