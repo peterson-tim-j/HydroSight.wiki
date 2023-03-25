@@ -9,7 +9,7 @@ This page details the [TFN](https://github.com/peterson-tim-j/HydroSight/wiki/Tr
  
 Importantly, the soil moisture equation is a very simple water balance model. While it has been found to be effective in simulating groundwater level dynamics in Australia, it should not be relied upon to simulate runoff. Furthermore, the model does not currently account for snow melt or irrigation.
 
-## Soil Moisture Equation
+## Soil Moisture Model Equations
 The soil moisture model can be used to simulate one soil moisture store or two parallel soil stores; which each represent different land cover types and can be used to simulate land cover change. Below is a diagram illustrating the one store model (left) and the two parallel store model; at the bottom of which is an equation showing how a flux from the two parallel stores is aggregated to a single flux.
 
 ![Soil moisture model diagram](https://user-images.githubusercontent.com/8623994/39183229-b06e1682-4802-11e8-932a-4ab3d608c7e0.png)
@@ -28,7 +28,7 @@ Using this snow accumulation equation, the liquid water _P<sub>liquid</sub>_ is 
 
 <img src="https://latex.codecogs.com/svg.image?P_{liquid}&space;=&space;\begin{cases}&space;&space;&space;&space;0,&&space;\text{if&space;}&space;T\leq&space;T_{melt}\\&space;&space;&space;&space;D&space;\left(T&space;-&space;T_{melt}&space;\right)&space;&plus;&space;P,&&space;\text{otherwise}\end{cases}" title="https://latex.codecogs.com/svg.image?P_{liquid} = \begin{cases} 0,& \text{if } T\leq T_{melt}\\ D \left(T - T_{melt} \right) + P,& \text{otherwise}\end{cases}" />
 
-## Soil Moisture ODE Variables
+## Model Variables
 The table below details each of the equation variables for the above ODE..
 
 | Equation Variable | Description |
@@ -39,17 +39,20 @@ The table below details each of the equation variables for the above ODE..
 |_P_|The daily precipitation rate [L/T]. This should be the precipitation at a location thought to be driving the aquifer recharge.|
 |_PET_|The daily areal potential evapotranspiration rate [L/T]. This should be the PET at a location thought to be influencing the recharge.|
 
-## Soil Moisture Input Timeseries
-The soil moisture models requires two input timeseries forcing data. If the soil model is used to [simulate landcover change](https://github.com/peterson-tim-j/HydroSight/wiki/Soil-moisture-model#simulating-land-cover-types), then a third input timeseries is required. All three inputs should extend from years prior to the first groundwater level observation to at least the most recent water level observation (see [Data Requirements](https://github.com/peterson-tim-j/HydroSight/wiki/Data-Requirements) for details). Below is a summary of the three data types.
+## Model Input Timeseries Data
+The soil moisture models requires a minimum two input timeseries forcing data. If the soil model is used to [simulate landcover change](https://github.com/peterson-tim-j/HydroSight/wiki/Soil-moisture-model#simulating-land-cover-types), then a third input timeseries is required. If snow accumulation and melt is included, then the daily mean temperature is also required.
+
+All inputs should extend from years prior to the first groundwater level observation to at least the most recent water level observation (see [Data Requirements](https://github.com/peterson-tim-j/HydroSight/wiki/Data-Requirements) for details). Below is a summary of the data types.
 
 | Input Timeseries Name | Description | Required?|
 |------------------|----------------------|---|
 |_precip_| Daily precipitation, ideally in units of mm/day.|Yes|
 |_et_| Daily areal potential evapotranspiration, ideally in units of mm/day|Yes|
+|_T_| Daily mean temperature, ideally in units of degree celsius|No|
 |_TreeFraction_|A normalised valued (i.e. between zero and one) where zero denotes that the land type being simulated does not exists and one denotes that the land type being simulated is fully established. This input is only required if [simulate landcover change](https://github.com/peterson-tim-j/HydroSight/wiki/Soil-moisture-model#simulating-land-cover-types)|No|
 
-## Soil Moisture Model Parameters
-The soil moisture equation requires six parameters but only the parameter _SMSC_ must be calibrated. The other parameters can be fixed (i.e. not calibrated) or calibrated. This allows considerable flexibility in the complexity of the soil model. For example, fixing α to 0 simulates all precipitation < _k<sub>inf</sub>_ as being infiltrated. Alternatively, fixing α to 1 simulates infiltration as a function of catchment wetness so that as the catchment wets up, infiltration declines. This flexibility allows the user to explore hypothesis for the vadose zone mechanisms driving the observed groundwater level dynamics.
+## Model Parameters
+The soil moisture can have a variable number of parameters to calibrate, with the minimum being only the parameter _SMSC_ must be calibrated. The other parameters can be fixed (i.e. not calibrated) or calibrated. This allows considerable flexibility in the complexity of the soil model. For example, fixing α to 0 simulates all precipitation < _k<sub>inf</sub>_ as being infiltrated. Alternatively, fixing α to 1 simulates infiltration as a function of catchment wetness so that as the catchment wets up, infiltration declines. This flexibility allows the user to explore hypothesis for the vadose zone mechanisms driving the observed groundwater level dynamics.
 
 The soil moisture model also has parameters which do not appear in the above differential equation but do control the calculation of the fluxes from the model (denote by * in the table below). For example, the free-drainage may occur by soil matrix flow and preferential flow of runoff re-routed to recharge. 
 
@@ -70,6 +73,9 @@ The table below details each parameter able to be controlled by the user, its ph
 |α|Power term controlling the fraction of precipitation available for infiltration, which is conceptualised as the catchment wetness. A value of zero causes all precipitation to be available for infiltration. |0<=α<=Inf|0|No|
 |β|Power term controlling the drainage response of the soil to moisture. A large transformed value (eg 2) simulates drainage to have a threshold-like response where drainage only occurs when the soil is _wet_.|1<=β<=Inf <br/>0<=β<=Inf|0.5|Yes|
 |γ|Power term controlling the fraction of PET available for soil evapotranspiration. A transformed value of zero produces a linear relationship between PET and model soil ET.|0.01<=γ<=100<br/>-2<=γ<=2|0|No|
+|ε|Fraction of SMSC, below which all precip. infiltrates. Requires α>0. Improves runoff estimation by allowing all precip. to infiltrate whenthe soil moisture is below ε*SMSC|0<=ε<=1|0|No|
+|D| Snow melt degree-day melt factor (unit of mm/degree/day). Require input temperature data. |0<=D<=2|Inf|No|
+|T<sub>melt</sub>| Threshold temperature for snow melt (degree Cy). Requires input temperature data.|-5<=T<sub>melt</sub><=5|Inf|No|
 
 ## Soil Moisture Fluxes
 
