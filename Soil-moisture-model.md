@@ -18,7 +18,18 @@ The single store soil moisture model is defined by the following ordinary differ
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=\frac{dS}{dt}&space;=&space;P_{inf}&space;\left(1&space;-&space;\frac{S}{SMSC}\right)^\alpha&space;-&space;k_{sat}&space;\left(\frac{S}{SMSC}\right)^\beta&space;-&space;PET&space;\left(\frac{S}{SMSC}\right)^\gamma" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\frac{dS}{dt}&space;=&space;P_{inf}&space;\left(1&space;-&space;\frac{S}{SMSC}\right)^\alpha&space;-&space;k_{sat}&space;\left(\frac{S}{SMSC}\right)^\beta&space;-&space;PET&space;\left(\frac{S}{SMSC}\right)^\gamma" title="\frac{dS}{dt} = P_{inf} \left(1 - \frac{S}{SMSC}\right)^\alpha - k_{sat} \left(\frac{S}{SMSC}\right)^\beta - PET \left(\frac{S}{SMSC}\right)^\gamma" /></a>
 
-The equation contains one state variable and requires the input of two daily meteorological time series. For the two store model both stores are simulated using the above equation. The only difference between the non-tree and tree stores is that the soil moisture capacity of the two stores can differ because the soil moisture capacity of the tree store is defined by a separate parameters, _SMSC<sub>trees</sub>_. The table below details each of the equation variables.
+The equation contains one state variable and requires the input of two daily meteorological time series. For the two store model both stores are simulated using the above equation. The only difference between the non-tree and tree stores is that the soil moisture capacity of the two stores can differ because the soil moisture capacity of the tree store is defined by a separate parameters, _SMSC<sub>trees</sub>_. 
+
+As of HydroSight version 1.4.1.4, a snow melt model was added to the soil model. The snow accumulation, ω, is defined as a function of the daily temperature, T; a threshold temperature for melting, _T<sub>melt</sub>_ and a degree-day-melt rate, D:
+
+<img src="https://latex.codecogs.com/svg.image?\frac{\mathrm{d&space;\omega&space;}&space;}{\mathrm{d}&space;t}&space;=&space;\begin{cases}&space;&space;&space;&space;P,&&space;\text{if&space;}&space;T\leq&space;T_{melt}\\&space;&space;&space;&space;D&space;\left(T&space;-&space;T_{melt}&space;\right),&&space;\text{otherwise}\end{cases}" title="https://latex.codecogs.com/svg.image?\frac{\mathrm{d \omega } }{\mathrm{d} t} = \begin{cases} P,& \text{if } T\leq T_{melt}\\ D \left(T - T_{melt} \right),& \text{otherwise}\end{cases}" />
+
+Using this snow accumulation equation, the liquid water _P<sub>liquid</sub>_ is equal to the melted snow plus the precipitation (when T > _T<sub>melt</sub>_):
+
+<img src="https://latex.codecogs.com/svg.image?P_{liquid}&space;=&space;\begin{cases}&space;&space;&space;&space;0,&&space;\text{if&space;}&space;T\leq&space;T_{melt}\\&space;&space;&space;&space;D&space;\left(T&space;-&space;T_{melt}&space;\right)&space;&plus;&space;P,&&space;\text{otherwise}\end{cases}" title="https://latex.codecogs.com/svg.image?P_{liquid} = \begin{cases} 0,& \text{if } T\leq T_{melt}\\ D \left(T - T_{melt} \right) + P,& \text{otherwise}\end{cases}" />
+
+## Soil Moisture ODE Variables
+The table below details each of the equation variables for the above ODE..
 
 | Equation Variable | Description |
 |------------------|----------------------|
