@@ -10,6 +10,9 @@ This page details the [TFN](https://github.com/peterson-tim-j/HydroSight/wiki/Tr
 Importantly, the soil moisture equation is a very simple water balance model. While it has been found to be effective in simulating groundwater level dynamics in Australia, it should not be relied upon to simulate runoff. Furthermore, the model does not currently account for snow melt or irrigation.
 
 ## Soil Moisture Model Equations
+The soil moisture model consists of equations for a single storage vadose zone, two parallel vadose zones (for simulating vegetation land cover change) and a snow melt model.
+
+### Soil moisture storage
 The soil moisture model can be used to simulate one soil moisture store or two parallel soil stores; which each represent different land cover types and can be used to simulate land cover change. Below is a diagram illustrating the one store model (left) and the two parallel store model; at the bottom of which is an equation showing how a flux from the two parallel stores is aggregated to a single flux.
 
 ![Soil moisture model diagram](https://user-images.githubusercontent.com/8623994/39183229-b06e1682-4802-11e8-932a-4ab3d608c7e0.png)
@@ -20,10 +23,15 @@ The single store soil moisture model is defined by the following ordinary differ
 
 The equation contains one state variable and requires the input of two daily meteorological time series. For the two store model both stores are simulated using the above equation. The only difference between the non-tree and tree stores is that the soil moisture capacity of the two stores can differ because the soil moisture capacity of the tree store is defined by a separate parameters, _SMSC<sub>trees</sub>_. 
 
-The figure below illustrates how the soil moisture ODE fluxes change with the relevant model parameters. The top-left plot shows how the infiltration capacity varies with soil moisture, whereby when the soil is dry all of the precipitation can infiltrate. Conversely, when the soil is saturated, none of the precipitation can infiltrate and it all runs off.
+The figure below illustrates how the soil moisture ODE fluxes change with the relevant model parameters. Each plot is explained below:
+* top-left plot shows how the infiltration capacity varies with soil moisture, whereby when the soil is dry all of the precipitation infiltrates. Conversely, when the soil is saturated, none of the precipitation infiltrates and it all runs off. When α is greater than one the infiltration declines rapidly with soil moisture.
+* top-right plot shows how the infiltration capacity varies with soil moisture and the ε parameter (i.e. the fraction of the soil moisture capacity below which all precip. infiltrates). When ε equals 0.5, all precipitation infiltrates until the soil is 50% full, after which runoff commences.
+* bottom-left plot shows how recharge from out of the bottom of the soil layer varies with soil moisture (expressed as a fraction of the vertical conductivity, _K<sub>sat</sub>_). When β equals 8, recharge only begins once the soil moisture is at ~60% capacity. This results in episodic recharge events, rather than a more continuous recharge rate.
+* bottom-right plot shows how soil evapotranspiration changes with soil moisture . When γ equals one the ET increases linearly with soil moisture. When γ is less than one the ET persists at a more constant and higher level, which is conceptualised as the vegetation trying to maintain a constant rate of water usage.
 
 ![Soil model fluxes](https://user-images.githubusercontent.com/8623994/227758515-f4e4cf8a-9026-4e7b-aa29-d5597e3cbc25.svg)
 
+### Snow melt
 As of HydroSight version 1.4.1.4, a snow melt model was added to the soil model. The snow accumulation, ω, is defined as a function of the daily temperature, T; a threshold temperature for melting, _T<sub>melt</sub>_ and a degree-day-melt rate, D:
 
 <img src="https://latex.codecogs.com/svg.image?\frac{\mathrm{d&space;\omega&space;}&space;}{\mathrm{d}&space;t}&space;=&space;\begin{cases}&space;&space;&space;&space;P,&&space;\text{if&space;}&space;T\leq&space;T_{melt}\\&space;&space;&space;&space;D&space;\left(T&space;-&space;T_{melt}&space;\right),&&space;\text{otherwise}\end{cases}" title="https://latex.codecogs.com/svg.image?\frac{\mathrm{d \omega } }{\mathrm{d} t} = \begin{cases} P,& \text{if } T\leq T_{melt}\\ D \left(T - T_{melt} \right),& \text{otherwise}\end{cases}" />
