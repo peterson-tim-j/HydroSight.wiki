@@ -18,7 +18,9 @@ The single store soil moisture model is defined by the following ordinary differ
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=\frac{dS}{dt}&space;=&space;P_{inf}&space;\left(1&space;-&space;\frac{S}{SMSC}\right)^\alpha&space;-&space;k_{sat}&space;\left(\frac{S}{SMSC}\right)^\beta&space;-&space;PET&space;\left(\frac{S}{SMSC}\right)^\gamma" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\frac{dS}{dt}&space;=&space;P_{inf}&space;\left(1&space;-&space;\frac{S}{SMSC}\right)^\alpha&space;-&space;k_{sat}&space;\left(\frac{S}{SMSC}\right)^\beta&space;-&space;PET&space;\left(\frac{S}{SMSC}\right)^\gamma" title="\frac{dS}{dt} = P_{inf} \left(1 - \frac{S}{SMSC}\right)^\alpha - k_{sat} \left(\frac{S}{SMSC}\right)^\beta - PET \left(\frac{S}{SMSC}\right)^\gamma" /></a>
 
-The equation contains one state variable and requires the input of two daily meteorological time series. For the two store model both stores are simulated using the above equation. The only difference between the non-tree and tree stores is that the soil moisture capacity of the two stores can differ because the soil moisture capacity of the tree store is defined by a separate parameters, _SMSC<sub>trees</sub>_. 
+The equation contains one state variable and requires the input of two daily meteorological time series. For the two store model both stores are simulated using the above equation. The only difference between the non-tree and tree stores is that the soil moisture capacity of the two stores can differ because the soil moisture capacity of the tree store is defined by a separate parameters, _SMSC<sub>trees</sub>_. The plot below illustrates how the soil moisture ODE fluxes change with the relevant model parameters.
+
+![Soil model fluxes](https://user-images.githubusercontent.com/8623994/227758515-f4e4cf8a-9026-4e7b-aa29-d5597e3cbc25.svg)
 
 As of HydroSight version 1.4.1.4, a snow melt model was added to the soil model. The snow accumulation, ω, is defined as a function of the daily temperature, T; a threshold temperature for melting, _T<sub>melt</sub>_ and a degree-day-melt rate, D:
 
@@ -79,7 +81,7 @@ The table below details each parameter able to be controlled by the user, its ph
 
 ## Soil Moisture Fluxes
 
-The following soil state variable and fluxes can be used in the time-series modelling and each is listed within the [_HydroSight_ GUI](https://github.com/peterson-tim-j/HydroSight/wiki/Graphical-interface). Those fluxes that are generally appropriate to use with the weighting functions are also denoted below, though all of the fluxes below could be used and all are available during graphical examination of the model forcing data.
+The following table soil state variable and fluxes can be used in the time-series modelling and each is listed within the [_HydroSight_ GUI](https://github.com/peterson-tim-j/HydroSight/wiki/Graphical-interface). Those fluxes that are generally appropriate to use with the weighting functions are also denoted below, though all of the fluxes below could be used and all are available during graphical examination of the model forcing data.
 
 If the parallel soil model is used, then each of the following is also available for just the non-tree soil store (denoted by _nontree_ extension) and the tree soil store (denoted by _tree_ extension). For the former, the store or flux is multiplied by (1-_f<sub>interflow</sub>_) * _TreeFraction_. For the latter, the store or flux is multiplied by f<sub>interflow</sub>_ * _TreeFraction_ 
 
