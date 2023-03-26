@@ -92,7 +92,14 @@ The following soil state variable and fluxes can be used in the time-series mode
 |_interflow_|Unsaturated interlow estimated as _f<sub>interflow</sub>_ * _drainage_. By default this flux is zero. |
 |_runoff_|Total daily runoff estimated as _precipitation_ - _infiltration_ + _interflow_.|
 |_SMS_|Soil moisture storage at the end of each day.|
-
+|_SMS_pcnt_|Soil moisture fraction (_SMS_/_SMSC_) at the end of each day.|
+|_effectivePrecip_| Precipitation limited by the maximum infiltration rate, _k<sub>inf</sub>_|
+|_infiltration_| Soil infiltration|
+|_infiltration_fracCapacity_|Maximum infiltration capacity given α and ε|
+|_snow_|Snow accumulated at the end of the day (as mm rainfall).|
+|_melt_|Melted snow at the end of the day (as mm rainfall)|
+|_liquidWater_|Rainfall plus melted snow at the end of the day|
+|mass_balance_error| Soil model mass balance error derived from numerical integration of sub-daily soil fluxes|
 ## Simulating Land Cover Types
 As outlined above, the parallel soil moisture model can be used to simulate the impacts from different vegetation; for example, trees and pastures. This is achieved by simulating a soil store for up to two land types and then weighting required flux from each soil model by an input time series of the fraction of the second land type. 
 
