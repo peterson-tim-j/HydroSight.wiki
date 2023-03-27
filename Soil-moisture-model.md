@@ -7,7 +7,7 @@ This page details the [TFN](https://github.com/peterson-tim-j/HydroSight/wiki/Tr
 * [Soil Moisture Fluxes](https://github.com/peterson-tim-j/HydroSight/wiki/Soil-moisture-model#soil-moisture-fluxes)
 * [Simulating Land Cover Types](https://github.com/peterson-tim-j/HydroSight/wiki/Soil-moisture-model#simulating-land-cover-types)
  
-Importantly, the soil moisture equation is a very simple water balance model. While it has been found to be effective in simulating groundwater level dynamics in Australia, it should not be relied upon to simulate runoff. Furthermore, the model does not currently account for snow melt or irrigation.
+Importantly, the soil moisture equation is a very simple water balance model. While it has been found to be effective in simulating groundwater level dynamics in Australia, it should not be relied upon to simulate runoff. Furthermore, the model does not currently account for irrigation - but which could be simulated by adding the irrigation depth to the precipitation input data..
 
 ## Soil Moisture Model Equations
 The soil moisture model consists of equations for a single storage vadose zone, two parallel vadose zones (for simulating vegetation land cover change) and a snow melt model.
