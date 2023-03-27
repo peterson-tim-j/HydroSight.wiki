@@ -12,5 +12,25 @@ _HydroSight_ simulates such partitioning of rainfall. However, if the soil moist
 
 The estimation of a plausible long-term average soil evapotranspiration (ET) required adoption of a relevant hydrological _law_. Few exist, but the Budyko curve (below) is a well established finding that explains the change in rainfall partitioning to runoff and ET. The curve was derived by examining the long-term average rainfall and runoff partitioning of hundreds of catchments in a wide range of climate types (and assuming no long-term change in storage and no recharge).
 
+<p align="center">
+<img src="https://user-images.githubusercontent.com/8623994/228083873-64b71942-45d2-438d-b212-777684e72584.jpg" />
+</p>
+<p align="center">
+Figure 1: Schematic of the Budyko curve. The x-axis shows the aridity, here labeled as the dryness index (rainfall / potential ET), and the y-axis shows the evaporative index (actual ET / rainfall). Source: <a href="https://doi.org/10.1111/gcb.12615">Creed et al. (2014)</a>.
+</p>
+  
+Over the long-term the ET from a catchment cannot exceed the rainfall, as shown in Fig. 1 by the y-axis being constrained to <=1. Looking at the x-axis, catchments that have less rainfall than the PET are water limited with those with more rainfall than PET are energy limited.
+
+## Using the Budyko Curve in HydroSight
+
+The Budyko curve (Fig. 1) uses estimates of the rainfall (P), actual catchment ET (AET) and the potential ET (PET). Calibrating a model using a soil moisture module requires input of P and PET, and so the only unknown is the AET. The AET is, however, estimated from the soil model. Therefore, for any given model the x-axis value within Fiq. 1 is know for the site and for any particular model parameter set we can calculate the y-axis value. From this we can calculate how far away the model is from the average catchment dynamics (dashed line) shown in Fig. 1 for the site's dryness index. However, knowing the distance from the average catchment dynamics is insufficient to decide if the model is acceptable. 
+
+Recently, the Budyko curve was extended from the dashed curve in Fig. 1 representing the average of hundreds of catchments to a probabilistic estimate (Fig. 2). For any given dryness index, the probabilistic estimate provides a probability distribution of the possible long-term average evaporative index. When the dryness index is 3.5 (see Fig 2) the probability distribution is pushed close to an evaporative index of one and it has a narrow range. Conversely, when the dryness index is 1.5 the mode of the distribution reduces and the range increases.
+
+
+
+
+ 
+
  
 
