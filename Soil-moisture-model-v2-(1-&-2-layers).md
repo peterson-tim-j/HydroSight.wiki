@@ -27,8 +27,22 @@ The Budyko curve (Fig. 1) uses estimates of the rainfall (P), actual catchment E
 
 Recently, the Budyko curve was extended from the dashed curve in Fig. 1 representing the average of hundreds of catchments to a probabilistic estimate (Fig. 2). For any given dryness index, the probabilistic estimate provides a probability distribution of the possible long-term average evaporative index. When the dryness index is 3.5 (see Fig 2) the probability distribution is pushed close to an evaporative index of one and it has a narrow range. Conversely, when the dryness index is 1.5 the mode of the distribution reduces and the range increases.
 
+<p align="center">
+<img src="https://user-images.githubusercontent.com/8623994/228089342-ce98e916-a470-4152-9bf3-74d8c4f1228e.png" />
+</p>
+<p align="center">
+Figure 2: Probabilistic Budyko curve. The x-axis shows the aridity, here labeled as the dryness index (rainfall / potential ET), and the y-axis shows the evaporative index (actual ET / rainfall). The bottom panel shows the distribution of the evaporative index for given values of the dryness index. Source: <a href="https://doi.org/10.1002/2015GL063449">Greeve et al. (2015)</a>.
+</p>
+  
+These evaporative index distributions now allow a HydroSight soil model ET to be probabilistically assessed. Specifically, HydroSight undertakes the following steps during the calibration to assess if a given parameter set is acceptable. If the parameter set not acceptable, then it is rejected, the outcome of which is that only parameter sets that produce a plausible soil ET are accepted:
 
-
+1. Calculate the daily soil evaporation for the given model parameters using the soil moisture model.
+2. Calculate the annual average modelled soil ET using the entire forcing record (up to the end of the calibrate date).
+3. Calculate the annual average rainfall and potential ET (PET) using the entire forcing record (up to the end of the calibrate date).
+4. Estimate the dryness index using the average P and PET.
+5. Using the implemented Greeve et al. (2015) probabilistic Budyko curve, calculate the probability distribution of the evaporative index using the site dryness index.
+6. Convert the evaporative index distribution into a distribution of actual ET using the site average rainfall.
+7. Assess if the annual average modelled soil ET is within the 10th to 90th percentile of the distribution of actual ET. If not, reject the parameter set.   
 
  
 
