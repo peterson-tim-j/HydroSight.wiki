@@ -1,6 +1,6 @@
 ## Overview
 The graphical user interface (GUI) for HydroSight provides an efficient means to build a wide range of groundwater time-series models without knowledge of Matlab programming or a copy of Matlab. It comprises of two independent components:
-* [Data Preparation](https://github.com/peterson-tim-j/HydroSight/wiki/Hydrograph-error-and-outlier-detection): a data analysis and outlier detection module for detecting and removing erroneous water level observations prior to time-series modelling.
+* [Outlier Removal](https://github.com/peterson-tim-j/HydroSight/wiki/Hydrograph-error-and-outlier-detection): a data analysis and outlier detection module for detecting and removing erroneous water level observations prior to time-series modelling.
 * [Time-series Modelling](https://github.com/peterson-tim-j/HydroSight/wiki/Time-series-models): a time-series modelling module for simulating hydrographs and, for example, decomposition of the hydrographs to drivers.
 
 A _HydroSight_ project can contain both types of components and the number models within a project is limited only by the computer RAM and hard-disk capacity. However, only one _HydroSight_ project can be loaded at a time. 
@@ -13,7 +13,7 @@ To assist in managing your project, the GUI contains a number of project wide to
 * **New Project**: Close the current project and create a new _HydroSight_ project.
 * **Set Project Folder**: Define the folder for the _HydroSight_ project. This must be done bore a time-series model is built and all input data file must be listed within this folder, or a sub-folder.
 * **Open Project**: Close the current project and open an existing _HydroSight_ project file.
-* **Import Model(s)**: Import user selected time-series models from another _HydroSight_ project file into the current project. Currently, this feature does not allow importing of _Data Preparation_ models. When a time-series model is imported, if a duplicate model exists within the current project then the model label is renamed with an extension denoting that it has been imported.  
+* **Import Model(s)**: Import user selected time-series models from another _HydroSight_ project file into the current project. Currently, this feature does not allow importing of _Outlier Removal_ models. When a time-series model is imported, if a duplicate model exists within the current project then the model label is renamed with an extension denoting that it has been imported.  
 * **Save Project as**: Save the current project to a new file name.
 * **Save Project**: Save the current project to the prior defined file name.
 * **Move models from RAM to HDD**: Move all project time-series models off RAM storage to the HDD. All built, calibrated and simulated time-series models are moved to the hard disk. This allows significantly more models to be analysed within one project. However, any operation requiring access to the models may be very slow. Such operations include changing settings or plot and exporting results. Hence, it is highly advisable to store the project file on a local hard-drive, and not a network location. Importantly, changes made to a model (e.g. rebuilting, calibrating or simulating) will be automatically saved to the project file. The project data tables within each tab will however not be automatically saved.
@@ -44,7 +44,18 @@ The GUI also has built in help. Aspects of this help are summarised below and sh
 The GUI consists of the following modules, each shown as a tab within the main interface. Depending upon what you want to do, only some of the modules may be required: 
 
 * [Project Description](https://github.com/peterson-tim-j/HydroSight/wiki/Project-description): optional step to record the project title and description.
-* [Data Preparation](https://github.com/peterson-tim-j/HydroSight/wiki/Date-preparation):  a data analysis and outlier detection module for detecting and removing erroneous water level observation. This analysis can be undertaken independent of the following modules.
+* [Outlier Removal](https://github.com/peterson-tim-j/HydroSight/wiki/Date-preparation):  a data analysis and outlier detection module for detecting and removing erroneous water level observation. This analysis can be undertaken independent of the following modules.
 * [Time-series Model Construction](https://github.com/peterson-tim-j/HydroSight/wiki/Model-construction): the time-series module for inputting data and defining the model structure.
 * [Time-series Model Calibration](https://github.com/peterson-tim-j/HydroSight/wiki/Model-Calibration): the time-series module for calibrating the constructed models.
 * [Time-series Model Simulation](https://github.com/peterson-tim-j/HydroSight/wiki/Model-simulation): the time-series module to use a calibrated model for scenario investigations or hydrograph interpolation or extrapolation.
+
+## Keystroke Shortcuts
+Keyboard shortcuts were added to version 1.4.1.4. The current keystroke shortcuts are:
+* **Ctrl-Shift-s**: Support HydroSight by giving it a Github star.
+* **Ctrl-o**: Open a new HydroSIght project.
+* **Ctrl-s**: Save the current HydroSIght project.
+* **Ctrl-1**: Show the [Project Description](https://github.com/peterson-tim-j/HydroSight/wiki/Project-description) GUI tab.
+* **Ctrl-2**: Show the [Outlier Removal](https://github.com/peterson-tim-j/HydroSight/wiki/Date-preparation) GUI tab.
+* **Ctrl-3**: Show the [Time-series Model Construction](https://github.com/peterson-tim-j/HydroSight/wiki/Model-construction) GUI tab.
+* **Ctrl-4**: Show the [Time-series Model Calibration](https://github.com/peterson-tim-j/HydroSight/wiki/Model-Calibration) GUI tab.
+* **Ctrl-5**: Show the [Time-series Model Simulation](https://github.com/peterson-tim-j/HydroSight/wiki/Model-simulation) GUI tab.
