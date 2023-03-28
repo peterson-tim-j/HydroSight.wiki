@@ -21,7 +21,7 @@ Figure 1: Schematic of the Budyko curve. The x-axis shows the aridity, here labe
   
 Over the long-term the ET from a catchment cannot exceed the rainfall, as shown in Fig. 1 by the y-axis being constrained to <=1. Looking at the x-axis, catchments that have less rainfall than the PET are water limited with those with more rainfall than PET are energy limited.
 
-## Using the Budyko Curve in HydroSight
+## Implementing the Budyko Curve in HydroSight
 
 The Budyko curve (Fig. 1) uses estimates of the rainfall (P), actual catchment ET (AET) and the potential ET (PET). Calibrating a model using a soil moisture module requires input of P and PET, and so the only unknown is the AET. The AET is, however, estimated from the soil model. Therefore, for any given model the x-axis value within Fiq. 1 is know for the site and for any particular model parameter set we can calculate the y-axis value. From this we can calculate how far away the model is from the average catchment dynamics (dashed line) shown in Fig. 1 for the site's dryness index. However, knowing the distance from the average catchment dynamics is insufficient to decide if the model is acceptable. 
 
@@ -44,7 +44,12 @@ These evaporative index distributions now allow a HydroSight soil model ET to be
 6. Convert the evaporative index distribution into a distribution of actual ET using the site average rainfall.
 7. Assess if the annual average modelled soil ET is within the 10th to 90th percentile of the distribution of actual ET. If not, reject the parameter set.   
 
- 
+The outcome from the above steps is that the calibrated model produces a plausible estimate of average soil ET. More importantly, now that the major rainfall flux (i.e. ET) is more reliably estimated, the modelled mean runoff and recharge should also be more reliable. 
 
- 
+[Peterson and Fulton (2019)](https://doi.org/10.1111/gwat.12946) detail the above approach and applied it to an groundwater supplied irrigation area in Victoria, Australia. They found that the approach significantly reduced the estimate of mean recharge (relative to version one soil models) and produced estimates that were in close agreement with independent estimates for the region.
 
+## Using the Budyko Curve in HydroSight
+
+Building models with the version 2 soil module is nearly identical to that for the version one models. No additional input data or parameters are required. Simply select either _climateTransform_soilMoistureModels_v2_ or _climateTransform_soilMoistureModels_2layer_v2_ from the list of forcing transform models.
+
+That said, the constraint on the mean soil ET makes finding valid soil parameter sets difficult. Trials have found that also calibrating the [γ parameter](https://github.com/peterson-tim-j/HydroSight/wiki/Soil-moisture-model#model-parameters) significantly improves the calibration time, the fit to the observed hydrograph and the estimated recharge. This is because the parameter controls the fraction of PET available for soil evapotranspiration whereby a transformed value of less than one enables the model to increase the soil ET (for a given soil moisture fraction), resulting in a higher mean soil ET (see [the plot here](https://github.com/peterson-tim-j/HydroSight/wiki/Soil-moisture-model#soil-moisture-storage) for details).
