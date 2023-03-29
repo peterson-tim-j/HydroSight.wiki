@@ -5,7 +5,7 @@
 **[Graphical interface](https://github.com/peterson-tim-j/HydroSight/wiki/Graphical-interface)**
 
   * [Project description](https://github.com/peterson-tim-j/HydroSight/wiki/Project-description)
-  * [Data preparation](https://github.com/peterson-tim-j/HydroSight/wiki/Date-preparation)
+  * [Outlier detection](https://github.com/peterson-tim-j/HydroSight/wiki/Date-preparation)
   * [Model construction](https://github.com/peterson-tim-j/HydroSight/wiki/Model-Construction)
   * [Model calibration](https://github.com/peterson-tim-j/HydroSight/wiki/Model-Calibration)
   * [Model simulation](https://github.com/peterson-tim-j/HydroSight/wiki/Model-simulation)
