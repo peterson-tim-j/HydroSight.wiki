@@ -11,6 +11,10 @@ HydroSight is an ongoing research project and its funding depends upon evidence 
 3. Posting a summary of how you've used HydroSight to the [Discussion Forum](https://github.com/peterson-tim-j/HydroSight/discussions). Details about the location of the application, the issues faced and how HydroSight contributed is greatly appreciated. Please add references to reports and papers - if they exist. 
 5. Contribute new modules, or de-bugging code, by:
    * [forking HydroSight](https://github.com/peterson-tim-j/HydroSight/fork) this repository;
+   * Install [git](https://git-scm.com/download) (if not already installed).
+   * Install [git-lfs](https://git-lfs.com/), so that the .mat binary files containing data can be downloaded (if not already installed).
+   * Create a local folder for your HydroSight code.
+   * Clone your fork to the local folder using, say [GitHub Desktop](https://desktop.github.com/).
    * Making the desired changes to the forked code;
    * Summarising the changes by adding to [ChangeLog.txt](https://github.com/peterson-tim-j/HydroSight/blob/master/ChangeLog.txt);
    * Adding to the [suite of tests](https://github.com/peterson-tim-j/HydroSight/tree/master/testing), if major changes or new features are proposed; 
