@@ -1,6 +1,6 @@
 ## Overview
 
-_HydroSight_ is an ongoing project that offers support to users, but is dependent upon non-financial community support. Below are ways that you can contribute, and ways that we can support you in using HydroSight.
+_HydroSight_ is an ongoing project that offers support to users, but it is dependent upon non-financial community support. Below are ways that you can contribute, and ways that we can support you in using HydroSight.
 
 ## Giving Support to _HydroSight_
 
@@ -24,9 +24,9 @@ HydroSight is an ongoing research project and its funding depends upon evidence 
 ## Getting Support in Using _HydroSight_
 In addition it the [online tutorial](https://github.com/peterson-tim-j/HydroSight/wiki/Tutorials) and [online documentation](https://github.com/peterson-tim-j/HydroSight/wiki), there are a number of ways to get support:
 
-* Visit the [FAQs](https://github.com/peterson-tim-j/HydroSight/wiki/FAQ).
 * Review the [journal papers](https://github.com/peterson-tim-j/HydroSight/wiki/Publications) explaining aspects of _Hydrosight_.
 * Posting a question to the [Discussion Forum](https://github.com/peterson-tim-j/HydroSight/discussions).
+* Visit the [FAQs](https://github.com/peterson-tim-j/HydroSight/wiki/FAQ).
 * Get in contact with the [creators of _HydroSight_](https://github.com/peterson-tim-j/HydroSight/wiki/About-the-developers).
 
 Lastly, the project team would be excited about discussion collaborations, such as new features or applications. To get in touch please email Dr. Tim Peterson at tim.peterson@monash.edu.au.
