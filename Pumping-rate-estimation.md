@@ -20,6 +20,15 @@ The different metering scenarios are defined from the [TFN input forcing data fi
 
 Also, it is important that there are >=1 period is metered so that the calibration can constrain the draw-down parameters (eg T and S). 
 
+When building this model component, there are also the following options: 
+* _Downscaling time-step_: Defines the highest frequency time step over which infrequent metering will be downscaled. The options are:
+   * 0: no downscaling. Over each period of -999s the pump will be modelled as either on or off over the whole period.
+   * 1: Monthly downscaling will be undertaken for each period of -999s. If the period is shorter than a month then the pump will be modelled as either on or off over the entire period. If a period of -999s is longer than a month then the modelling will examine turning the pump on or off for each of the months.
+   * 2: Weekly downscaling will be undertaken for each period of -999s.
+   * 3: Daily downscaling will be undertaken for each period of -999s. Peterson and Western (2019) shows that, for annual metering, downscaling to daily is unreliable. This option should only be used when the usage metering is more frequent than annual, e.g.  monthly.
+* _Minimum number of bore meter readings_: Defines the minimum number of meter readings over the entire record of pumping for the -999 periods to be downscaled. If a pump does not meet this criteria, then it is omitted from the modelling. Default is 2.
+* _Minimum days to downscale_: Defines the minimum duration of any unmetered -999 period for it to be downscaled. That is, if a period of -999 ends without a meter reading for the preceding period and the duration is less than this criteria, then the pumping over the period is set to zero and the period is not downscaled. If the period of -999s ends with a metered volume, the it is downscaled. Default is 7 days.
+
 ## Graphical interface usage tips
 The GUI includes tools to assist with the efficient selection of production bores for downscaling. To access the tools, place the cursor within the _Input data_ cell for the _pumpingRate_SAestimation_ function row within the model options in the [Model Construction](https://github.com/peterson-tim-j/HydroSight/wiki/Model-Construction) tab. Doing so should show a list of all non-date columns within the input forcing file. Right-clicking within the bottom table and selecting _Wizard..._ to open the window shown below. It can be used to select a maximum number of pumping bores within a user defined search radius. Once you are happy with the selected bores, right click again and select _Push "Required data" to component_ to assign the bores to a prior defined weighting function component.
 
