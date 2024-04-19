@@ -18,7 +18,27 @@ Additionally, the following modifications can be made to the model structure to 
 
 The different metering scenarios are defined from the [TFN input forcing data file](https://github.com/peterson-tim-j/HydroSight/wiki/Data-Requirements#forcing-data). Any pumping period that was infrequently metered is defined by -999 values in the forcing data file followed by the total extraction volume over the preceding period of -999s. A period with no metering is defined by a period of -999 values ending with a zero pumping rate.
 
-Also, it is important that there are >=1 period is metered so that the calibration can constrain the draw-down parameters (eg T and S). 
+To illustrate the input forcing data requirements, the table below shows that _Pump_1_ has two periods of -999. The first period (1/3/1990 - 1/6/1990) ends with a zero value. This is interpreted as the preceding 4 days as being unmetered. Over this period the calibration will examine if the pump should be on or off and the median daily metered usage (from the metered periods) will be assigned to each day that the pump is deemed to be on. Over the second period of -999s, it end with a metered volume (always in units of m<sup>3</sup>). This is interpreted as the total pumping volume over the preceding 5 days without metered usage. Again the calibration will assess if the pump is on or off. If the pump is deemed as being on for all of the six days (includes 1/14/1990) then the daily usage will be 20 m<sup>3</sup>/day. If however the calibration deems that the pump is only on for 3 of the 6 days then the usage will be 40 m<sup>3</sup>/day for each day that the pump is on.
+
+|Year|Month|Day|Precip|PET|Pump_1|
+|---:|---:|---:|---:|---:|---:|
+|1990|1|1|0|3.4|0|
+|1990|1|2|1|4.2|0|
+|1990|1|3|12|4.3|-999|
+|1990|1|4|0|5.2|-999|
+|1990|1|5|0|5.2|-999|
+|1990|1|6|0|5.2|-999|
+|1990|1|7|0|5.2|0|
+|1990|1|8|0|5.2|0|
+|1990|1|9|0|5.2|-999|
+|1990|1|10|0|5.2|-999|
+|1990|1|11|0|5.2|-999|
+|1990|1|12|0|5.2|-999|
+|1990|1|13|0|5.2|-999|
+|1990|1|14|0|5.2|120|
+|1990|1|15|0|5.2|0|
+
+
 
 When building this model component, there are also the following options: 
 * _Downscaling time-step_: Defines the highest frequency time step over which infrequent metering will be downscaled. The options are:
